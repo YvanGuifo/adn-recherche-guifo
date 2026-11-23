@@ -3,8 +3,20 @@
   "nom": "Traçabilité, provenance et gouvernance du code généré par IA",
   "search_query": "all:\"code provenance\" OR all:\"AI code governance\" OR (cat:cs.SE AND all:\"semantic validation\")",
   "axis": "axe1_2",
-  "executed_at": "2026-11-16",
+  "executed_at": "2026-11-23",
   "articles": [
+    {
+      "arxiv_id": "2611.23611v1",
+      "title": "RefinementGuard: Counterexample-Directed Semantic Qualification for Hidden Agent-Tool Execution",
+      "authors": [
+        "Adhyayan Veer Singh",
+        "Fanjiang Ye",
+        "Yuke Wang"
+      ],
+      "published": "2026-11-17T23:04:28Z",
+      "summary": "Tool runtimes can lower an agent-selected operation into a hidden parallel graph, reducing latency and context while risking semantic mistranslation. We introduce RefinementGuard: translation validation for hidden, effectful agent-tool lowerings, coupled to artifact-bound, fail-closed runtime admission. Qualification compares a candidate graph with an independent reference on isolated state using explicit parent-operation obligations. We evaluate two repository-level contracts, bug localization ",
+      "link": "https://arxiv.org/abs/2611.23611v1"
+    },
     {
       "arxiv_id": "2611.11192v1",
       "title": "Beyond Code Translation: Agentic Android-to-HarmonyOS Migration",
@@ -388,35 +400,20 @@
       "published": "2026-02-12T12:36:36Z",
       "summary": "Verifying that a compiled binary originates from its claimed source code is a fundamental security requirement, called source code provenance. Achieving verifiable source code provenance in practice remains challenging. The most popular technique, called reproducible builds, requires difficult matching and reexecution of build toolchains and environments. We propose a novel approach to verifiable provenance based on compiling software with zero-knowledge virtual machines (zkVMs). By executing a ",
       "link": "https://arxiv.org/abs/2602.11887v1"
-    },
-    {
-      "arxiv_id": "2602.02614v2",
-      "title": "Testing Storage-System Correctness: Challenges, Fuzzing Limitations, and AI-Augmented Opportunities",
-      "authors": [
-        "Ying Wang",
-        "Jiahui Chen",
-        "Dejun Jiang"
-      ],
-      "published": "2026-02-02T11:34:05Z",
-      "summary": "Storage systems are fundamental to modern computing infrastructures, yet ensuring their correctness remains challenging in practice. Despite decades of research on system testing, many storage-system failures (including durability, ordering, recovery, and consistency violations) remain difficult to expose systematically. This difficulty stems not primarily from insufficient testing tooling, but from intrinsic properties of storage-system execution, including nondeterministic interleavings, long-",
-      "link": "https://arxiv.org/abs/2602.02614v2"
     }
   ],
   "new_articles": [
     {
-      "arxiv_id": "2611.11192v1",
-      "title": "Beyond Code Translation: Agentic Android-to-HarmonyOS Migration",
+      "arxiv_id": "2611.23611v1",
+      "title": "RefinementGuard: Counterexample-Directed Semantic Qualification for Hidden Agent-Tool Execution",
       "authors": [
-        "Yinghang Ma",
-        "Wuyang Dai",
-        "Song Wang",
-        "Filipe Cogo",
-        "Zhen Ming",
-        "Jiang"
+        "Adhyayan Veer Singh",
+        "Fanjiang Ye",
+        "Yuke Wang"
       ],
-      "published": "2026-11-08T07:12:44Z",
-      "summary": "Migrating Android applications to HarmonyOS is an important yet challenging software engineering task. Existing large language model (LLM)-based migration approaches primarily translate code at the method or file level, overlooking project-wide dependencies and workflow coordination. Moreover, ArkTS, the primary language for HarmonyOS, is relatively low-resource, and migrated applications often lack sufficient tests for reliable verification, making end-to-end migration error-prone. We present A",
-      "link": "https://arxiv.org/abs/2611.11192v1"
+      "published": "2026-11-17T23:04:28Z",
+      "summary": "Tool runtimes can lower an agent-selected operation into a hidden parallel graph, reducing latency and context while risking semantic mistranslation. We introduce RefinementGuard: translation validation for hidden, effectful agent-tool lowerings, coupled to artifact-bound, fail-closed runtime admission. Qualification compares a candidate graph with an independent reference on isolated state using explicit parent-operation obligations. We evaluate two repository-level contracts, bug localization ",
+      "link": "https://arxiv.org/abs/2611.23611v1"
     }
   ]
 }
