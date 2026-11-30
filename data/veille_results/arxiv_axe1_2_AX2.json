@@ -3,7 +3,7 @@
   "nom": "Traçabilité, provenance et gouvernance du code généré par IA",
   "search_query": "all:\"code provenance\" OR all:\"AI code governance\" OR (cat:cs.SE AND all:\"semantic validation\")",
   "axis": "axe1_2",
-  "executed_at": "2026-11-23",
+  "executed_at": "2026-11-30",
   "articles": [
     {
       "arxiv_id": "2611.23611v1",
@@ -402,18 +402,5 @@
       "link": "https://arxiv.org/abs/2602.11887v1"
     }
   ],
-  "new_articles": [
-    {
-      "arxiv_id": "2611.23611v1",
-      "title": "RefinementGuard: Counterexample-Directed Semantic Qualification for Hidden Agent-Tool Execution",
-      "authors": [
-        "Adhyayan Veer Singh",
-        "Fanjiang Ye",
-        "Yuke Wang"
-      ],
-      "published": "2026-11-17T23:04:28Z",
-      "summary": "Tool runtimes can lower an agent-selected operation into a hidden parallel graph, reducing latency and context while risking semantic mistranslation. We introduce RefinementGuard: translation validation for hidden, effectful agent-tool lowerings, coupled to artifact-bound, fail-closed runtime admission. Qualification compares a candidate graph with an independent reference on isolated state using explicit parent-operation obligations. We evaluate two repository-level contracts, bug localization ",
-      "link": "https://arxiv.org/abs/2611.23611v1"
-    }
-  ]
+  "new_articles": []
 }
