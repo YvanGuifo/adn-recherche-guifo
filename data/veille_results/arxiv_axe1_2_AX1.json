@@ -3,867 +3,913 @@
   "nom": "Génie logiciel natif-IA / programmation agentique",
   "search_query": "all:\"AI-native software engineering\" OR all:\"agentic programming\" OR (cat:cs.SE AND all:\"large language model\")",
   "axis": "axe1_2",
-  "executed_at": "2026-11-30",
+  "executed_at": "2026-12-07",
   "articles": [
     {
-      "arxiv_id": "2611.37342v1",
-      "title": "From Domain Knowledge to Composable Reactive Code: LLM-Assisted Development with Scenario-Based Programming",
+      "arxiv_id": "2612.07652v1",
+      "title": "\"The Secret Is in the Sauce\": Partitioning Agent Skills to Protect Core Logic",
       "authors": [
-        "Adiel Ashrov",
-        "Tom Yaacov",
-        "Guy Katz"
+        "Qianli Wang",
+        "Huayong Wan",
+        "Yufei Ning",
+        "Junchao Wu",
+        "Boyang Ma",
+        "Lei Zhang",
+        "Biwei Yan",
+        "Yue Zhang"
       ],
-      "published": "2026-11-27T12:15:20Z",
-      "summary": "Reactive systems must continuously respond to events and coordinate interacting behaviors, making code generation challenging: reliability depends not only on individual components but on how they compose at runtime. We investigate Scenario-Based Programming (SBP) in two complementary roles: as a structured medium for communicating domain knowledge to a Large Language Model (LLM), and as the target paradigm for generated extensions. We implement the Taki card game in SBP and ask an LLM to genera",
-      "link": "https://arxiv.org/abs/2611.37342v1"
+      "published": "2026-12-04T15:28:55Z",
+      "summary": "Agent Skills enable large language model (LLM) agents to reuse domain expertise, but distributing Skills exposes proprietary logic, while hosting entire Skills remotely increases seller-side computational costs. Our key insight is that a Skill's core functionalities directly realize its advertised capabilities and can be separated from auxiliary operations. We present SkillSplit, a framework that automatically partitions existing Agent Skills to protect core functionalities while preserving loca",
+      "link": "https://arxiv.org/abs/2612.07652v1"
     },
     {
-      "arxiv_id": "2611.37105v1",
-      "title": "LineageForge: Large Language Model for Constructing Verifiable Smart Contract Vulnerability Datasets at Scale",
+      "arxiv_id": "2612.06881v1",
+      "title": "Do Execution Profiles Help LLMs Optimize Code? A Controlled Study with Open-Weight Models",
       "authors": [
-        "Yucheng Huang",
-        "Jinbo Wen",
-        "Jiawen Kang",
-        "Tenghui Huang",
+        "Nafis Tahmid",
+        "Mohammad Sadat Hossain",
+        "Rifat Shahriyar"
+      ],
+      "published": "2026-12-04T05:09:15Z",
+      "summary": "Large language models (LLMs) can optimize code by identifying inefficient operations and generating faster alternatives. Scalene, a Python performance profiler, identifies costly operations by showing where execution time is spent. We develop a benchmark and evaluation framework to examine when profiling improves optimization, including when models can revise earlier attempts using execution feedback. Six open-weight models optimize 20 Python functions with bottlenecks that are apparent or hidde",
+      "link": "https://arxiv.org/abs/2612.06881v1"
+    },
+    {
+      "arxiv_id": "2612.06859v1",
+      "title": "How Far Is a Local Self-Adaptive Agent from Frontier Models on Scientific Code?",
+      "authors": [
+        "Wannita Takerngsaksiri",
+        "Manya Mahajan",
+        "Scott Barnett"
+      ],
+      "published": "2026-12-04T04:39:51Z",
+      "summary": "Autonomous research agents built on large language models (LLMs) now generate the code behind scientific results, and such code often runs yet is scientifically wrong. To mitigate this, in software engineering, iterative code refinement, which later evolved into self-adaptive agents, is known to improve results on unit-test benchmarks. However, little has been measured on scientific code. In addition, while frontier models lead across benchmarks, open-weight models that run locally have grown ca",
+      "link": "https://arxiv.org/abs/2612.06859v1"
+    },
+    {
+      "arxiv_id": "2612.06203v1",
+      "title": "Cost-Effective Maintenance of Requirements-Test Alignment via Quantized LLMs",
+      "authors": [
+        "Erik Lindstrand",
+        "Michal Spano",
+        "Mariia Zabolotnia",
+        "Francisco Gomes de Oliveira Neto"
+      ],
+      "published": "2026-12-03T18:17:59Z",
+      "summary": "Large Language Models (LLMs) have recently shown promise for automating requirements-test (RT) trace generation, a task that supports software maintenance and evolution by maintaining alignment between requirements and testing artifacts. However, the computational cost of deploying full-precision LLMs can limit their practical use in development environments. In this paper, we investigate whether quantized LLMs, which use lower-precision weights to reduce memory and computational requirements an",
+      "link": "https://arxiv.org/abs/2612.06203v1"
+    },
+    {
+      "arxiv_id": "2612.06141v1",
+      "title": "USC AIHub: Design and Empirical Characterization of Shared Generative AI Infrastructure for Higher Education",
+      "authors": [
+        "Nathan Elger",
+        "Jun Zhou",
+        "Ben Torkian",
+        "Adam Frederiksen",
+        "Myk Milligan",
+        "Bob Doran",
+        "David Reddy",
+        "Beth Woods",
+        "Harry Jenkins",
+        "Chris Drake",
+        "Austin Blackwell",
+        "Paul Sagona"
+      ],
+      "published": "2026-12-03T17:39:34Z",
+      "summary": "Universities face growing demand for generative AI while managing constraints in GPU capacity, service governance, and model integration. We present USC AIHub, a university-hosted generative AI service integrating Open WebUI, LiteLLM, Ollama, and vLLM on a server equipped with four NVIDIA H100 GPUs. We characterize the platform through four representative workload families: academic question answering, agentic programming, retrieval-augmented generation (RAG), and multimodal image understanding,",
+      "link": "https://arxiv.org/abs/2612.06141v1"
+    },
+    {
+      "arxiv_id": "2612.05953v1",
+      "title": "TraceMetis: Towards Agent Comprehensibility",
+      "authors": [
+        "Zhao Zhang",
+        "Chao Peng",
+        "Peijie Dong",
+        "Laiheng Song",
+        "Guoqing Wang",
+        "Hande Dong",
+        "Qiang Lin",
+        "Yingfei Xiong"
+      ],
+      "published": "2026-12-03T15:45:50Z",
+      "summary": "Large language model (LLM) agents now carry out tasks that span hundreds of steps over hours or days, and people increasingly review such runs only at milestones or after they finish. To trust a run, a reviewer must tell which subgoals the agent pursued, which attempts failed, why it changed approach, and what caveats qualify its result; we call this property agent comprehensibility. The trace of a run records every action, yet it answers none of these questions directly: it interleaves actions ",
+      "link": "https://arxiv.org/abs/2612.05953v1"
+    },
+    {
+      "arxiv_id": "2612.05714v1",
+      "title": "Optimizing LLM Inference on Heterogeneous Edge SoCs with Operator-Level Controls",
+      "authors": [
+        "Hanzhang Ma",
+        "Qianjun Zheng",
+        "Bohua Zou",
+        "Debayan Roy",
+        "Sudeep Kanav",
+        "Binqi Sun",
+        "Lin Wang",
+        "Yutao Liu"
+      ],
+      "published": "2026-12-03T13:54:06Z",
+      "summary": "On-device large language model (LLM) inference on heterogeneous edge systems-on-chip (SoCs) can improve privacy, latency, and energy efficiency. However, efficiently exploiting CPU-NPU heterogeneity is challenging because matrix multiplication (MM) performance varies substantially across tensor geometries and accelerator configurations, while NPU execution may also face limited accelerator-addressable memory. We present a two-stage framework for shape-aware MM placement in edge LLM inference. St",
+      "link": "https://arxiv.org/abs/2612.05714v1"
+    },
+    {
+      "arxiv_id": "2612.05686v1",
+      "title": "Uncovering Device-Effect Authorization Inconsistencies in MCP-Based IoT Systems",
+      "authors": [
+        "Boyang Ma",
+        "Jinku Li",
         "Ming Li",
-        "Chengjun Cai",
-        "Hongfa Ding",
-        "Shuyuan Lin"
+        "Jiasi Weng",
+        "Yue Zhang"
       ],
-      "published": "2026-11-27T09:01:19Z",
-      "summary": "Smart contract vulnerabilities pose serious security risks to decentralized applications. Given that deployed smart contract code is generally immutable, detecting vulnerabilities before deployment is crucial. Smart Contract Vulnerability (SCV) datasets play a key role in developing and evaluating vulnerability detection tools. Existing SCV datasets are commonly constructed through tool-based labeling, manual curation, or predefined vulnerability injection. However, these approaches face three k",
-      "link": "https://arxiv.org/abs/2611.37105v1"
+      "published": "2026-12-03T13:37:15Z",
+      "summary": "The Model Context Protocol (MCP) enables large language model (LLM) agents to interact with Internet of Things (IoT) devices through standardized tools. However, authorizing tool invocations does not necessarily authorize their resulting device effects. Discrepancies in execution paths, operation semantics, and authorization states may produce unauthorized effects, a problem we term device-effect authorization inconsistency. We present MICE, an automated detection framework that recovers tool-to",
+      "link": "https://arxiv.org/abs/2612.05686v1"
     },
     {
-      "arxiv_id": "2611.37035v1",
-      "title": "ChainVul: A Root-Cause-Chain-Based Vulnerability Benchmark for Precise LLM and Agent Assessment",
+      "arxiv_id": "2612.05484v1",
+      "title": "Can LLM Agents Program Model Safety? Exploring Autonomous Safety Control in Weight Space",
       "authors": [
-        "Tiantian Sun",
-        "Yuyang Xie",
-        "Jinlong He",
-        "Shixin Zhang",
-        "Jiwei Yan",
-        "Jun Yan",
-        "Jian Zhang"
+        "Junchi Chen",
+        "Changtao Miao",
+        "Zhenchao Jin",
+        "Yuxiao Xiang",
+        "Kaichao Jiang",
+        "Haojie Yuan",
+        "Qi Chu",
+        "Tao Gong",
+        "Nenghai Yu"
       ],
-      "published": "2026-11-27T08:00:29Z",
-      "summary": "Large language models (LLMs) and agents are increasingly adopted for vulnerability detection, yet precisely evaluating their effectiveness on real-world vulnerabilities remains challenging. Existing benchmarks suffer from two major limitations: (1) unclear boundaries of complete vulnerability relevant code contexts, and (2) coarse-grained metrics for judging detection results. These limitations hinder the reliable evaluation of vulnerability detection results produced by LLMs and agents. To addr",
-      "link": "https://arxiv.org/abs/2611.37035v1"
+      "published": "2026-12-03T11:09:57Z",
+      "summary": "Safety alignment in large language models remains fragile under parameter changes. While existing weight interventions rely on researcher-designed procedures, open weights and code execution enable LLM agents to autonomously explore target-specific edits. We investigate whether general-purpose agents can autonomously modify a model's safety behavior via gradient-free weight interventions while preserving normal task capabilities. We propose Autonomous Safety Control, a reusable framework built a",
+      "link": "https://arxiv.org/abs/2612.05484v1"
     },
     {
-      "arxiv_id": "2611.36967v1",
-      "title": "Which Link Should I Look At First?: Automated Link Ranking in Code Reviews",
+      "arxiv_id": "2612.05192v1",
+      "title": "Test-Centric Code Generation: Enhancing Test Diversity, Reliability, and Utilization",
       "authors": [
-        "Panya Trakoolgerntong",
-        "Arus Thienmee",
-        "Patsathorn Chadbantern",
-        "Chaiyong Ragkhitwetsagul",
-        "Morakot Choetkiertikul",
-        "Tao Xiao",
-        "Patanamon Thongtanunam",
-        "Yasutaka Kamei"
+        "Chaohang Wen",
+        "Zhao Tian",
+        "Shiqi Kuang",
+        "Chaofan Tao",
+        "Shaowei Wang",
+        "Xiaohui Li",
+        "Haoli Bai",
+        "Lifeng Shang",
+        "Junjie Chen"
       ],
-      "published": "2026-11-27T06:31:24Z",
-      "summary": "Pull requests (PRs) on GitHub often include hyperlinks to issues, commits, and documentation that reviewers must manually inspect, which can lead to context switching and increased cognitive load. We conduct an empirical study of 486,423 PRs from 50 popular GitHub repositories and find that hyperlinks are pervasive, with an average of 4.69 links per PR description and a highly skewed distribution. Motivated by these findings, we propose an automated approach that ranks the links within a PR desc",
-      "link": "https://arxiv.org/abs/2611.36967v1"
+      "published": "2026-12-03T08:01:44Z",
+      "summary": "Large Language Models (LLMs) have made significant progress in code generation, yet the correctness of generated code remains a major challenge, particularly for complex programming tasks. Test-driven code generation offers a promising solution by leveraging automatically generated tests to guide code generation and verification. However, existing approaches often suffer from insufficient test correctness, limited test diversity, and inadequate utilization of test information. To address these l",
+      "link": "https://arxiv.org/abs/2612.05192v1"
     },
     {
-      "arxiv_id": "2611.36559v1",
-      "title": "Reinforcement Building: Toward Self-Improving Harnesses for Defensive Software Security Agents",
+      "arxiv_id": "2612.05155v1",
+      "title": "Garbage In, Verified Out When the Verifier Is Wrong",
       "authors": [
-        "Amine Lbath",
-        "Aurelien Delaitre",
-        "Vadim Okun",
-        "Massih-Reza Amini"
+        "Kervin Joshua Lucas",
+        "Inhi Kim"
       ],
-      "published": "2026-11-26T18:55:06Z",
-      "summary": "Large language model (LLM) agents have become capable of discovering and exploiting vulnerabilities in real-world software with limited human intervention. This widens an asymmetry that already favors attackers, who need a single overlooked vulnerability, whereas defenders must find and fix vulnerabilities before they are exploited. Defenders therefore need markedly better defensive repair agents to keep up with the growing number of discovered vulnerabilities. With each new generation of models",
-      "link": "https://arxiv.org/abs/2611.36559v1"
+      "published": "2026-12-03T07:31:58Z",
+      "summary": "A growing family of AI systems lets a large language model propose an answer and accepts it only after an external checker, called a verifier, approves it. The design assumes that the verifier is right. This retrospective case study examines a pipeline for repairing household travel-survey records in which the verifier was wrong, because a data-loading defect made it compute travel speeds from a column that did not hold trip distance. Its speed alerts therefore asserted violations that the data ",
+      "link": "https://arxiv.org/abs/2612.05155v1"
     },
     {
-      "arxiv_id": "2611.36552v1",
-      "title": "Agent Smith in Action: Internet-scale, Automated Security Analysis of MCP Tools",
+      "arxiv_id": "2612.05131v1",
+      "title": "PathConFuzz: Constraint-Guided Fuzzing via Path Analysis for Web Applications",
       "authors": [
-        "Mingming Zha",
-        "Ying Li",
-        "Yuan Tian",
-        "XiaoFeng Wang"
+        "Xiarun Chen",
+        "Jiaxing Xu",
+        "Chenhui Cui",
+        "Chunrong Fang",
+        "Wenjun Wu",
+        "Weiping Wen",
+        "Tao Li",
+        "Rubing Huang",
+        "Tsong Yueh Chen"
       ],
-      "published": "2026-11-26T18:49:35Z",
-      "summary": "The Model Context Protocol (MCP) has rapidly emerged as a common interface through which AI applications and agents connect to external tools, raising a software-engineering challenge for security analysis: independently developed tools are often composed at run time by a large language model (LLM) or a user through files, shared state, parameters, and conversational context, allowing exploitable tool chains to arise even when each individual tool appears benign. These implicit cross-tool depend",
-      "link": "https://arxiv.org/abs/2611.36552v1"
+      "published": "2026-12-03T07:14:43Z",
+      "summary": "Automated vulnerability detection is essential for web application security. Although fuzzing is widely adopted, complex structural and semantic constraints cause existing fuzzers to generate invalid inputs that fail to reach sensitive operations. Static analysis identifies candidate paths to sensitive operations, yet reports only potential reachability rather than concrete triggering inputs or confirmed exploitability. While large language models (LLMs) can extract implicit constraints, applyin",
+      "link": "https://arxiv.org/abs/2612.05131v1"
     },
     {
-      "arxiv_id": "2611.36449v1",
-      "title": "Why Johnny Can't Vibe: The Competence Paradox of AI-Assisted Software Development",
+      "arxiv_id": "2612.05071v1",
+      "title": "Are They Really Multi-Agent? Architectures, Claims, and Containers in LangGraph Systems",
       "authors": [
-        "Sabbir Bin Abdul Latif",
-        "Md Raihan",
-        "Md. Mahfuzul Ahsan",
-        "MD. Fakhruddin Gazzali",
-        "Jannatun Noor"
+        "Meriem Mastouri",
+        "Emna Ksontini",
+        "Amine Barrak"
       ],
-      "published": "2026-11-26T17:35:42Z",
-      "summary": "Large Language Models generate code, but not the responsibility that writing it carried, so the effort AI-assisted development was meant to remove moves elsewhere. We studied where, via a mixed-methods study of Bangladeshi developers: 116 survey respondents, plus contextual inquiry and interviews with 14 developers building an application with their own tools. Developers moved planning into files the agent reads automatically, drew deliberate delegation boundaries, treated token cost as an activ",
-      "link": "https://arxiv.org/abs/2611.36449v1"
+      "published": "2026-12-03T06:19:48Z",
+      "summary": "Large language model (LLM) agents are increasingly shaping software frameworks, benchmarks, and deployment platforms. However, the distinction between workflows and agents remains inconsistent, and little is known about how multi-agent systems are actually implemented, described, and deployed. In this paper, we conduct an empirical study of 443 open-source LangGraph systems that ship deployment artifacts. We examine their source-level architectures, compare implemented architectures with reposit",
+      "link": "https://arxiv.org/abs/2612.05071v1"
     },
     {
-      "arxiv_id": "2611.35997v1",
-      "title": "Memory Matters, but Retrieval Is Not Enough: An Empirical Study of Memory Systems",
+      "arxiv_id": "2612.04670v1",
+      "title": "VeriMig: A Verification-Gated LLM Framework for Sybase ASE to SQL Server Migration",
       "authors": [
-        "Muhammad Waseem",
-        "Md Nasir Uddin Shuvo",
-        "Md Aidul Islam",
-        "Sampo Autio",
-        "Juho Poteri",
-        "Arto Salminen",
-        "Pekka Abrahamsson"
+        "Prasad Manda",
+        "Sharath Chandra Kampili",
+        "Pramod Begur Nagaraj"
       ],
-      "published": "2026-11-26T12:19:12Z",
-      "summary": "Large language model (LLM)-based systems increasingly use external memory to retain and reuse information across iterative interactions. This capability is relevant to AI-supported software evolution and engineering workflows, in which later steps depend on earlier decisions, constraints, and intermediate results. However, evidence remains limited about whether implemented memory systems improve performance on interdependent tasks or mainly increase retrieval activity. We conduct a matched compa",
-      "link": "https://arxiv.org/abs/2611.35997v1"
+      "published": "2026-12-02T21:51:27Z",
+      "summary": "Large language models (LLMs) can translate SAP Adaptive Server Enterprise (ASE) Transact-SQL to Microsoft SQL Server, but a translation that compiles may still behave differently. We present VeriMig, a framework that checks each translation with four gates: deployment, a lint for remaining ASE constructs, differential execution against a reviewed reference translation, and data reconciliation. Only the first two gates give feedback to the model's repair loop, so the references never shape the tr",
+      "link": "https://arxiv.org/abs/2612.04670v1"
     },
     {
-      "arxiv_id": "2611.35800v1",
-      "title": "Specializing LLM Agents for Natural Language GUI Test Execution",
+      "arxiv_id": "2612.04651v1",
+      "title": "Isolation-Aware Migration from Legacy Relational Databases to Distributed SQL: Measuring and Containing Transaction Retry Risk in AI-Assisted Modernization",
       "authors": [
-        "Ange Bardet",
-        "Moncef Zermache",
-        "Alexis Thomas",
-        "Arthur Gonzalez",
-        "Damien Nortier",
-        "Tom Millerat",
-        "Sébastien Salva",
-        "Redha Taguelmimt"
+        "Sharath Chandra Kampili"
       ],
-      "published": "2026-11-26T09:21:43Z",
-      "summary": "Executing natural language (NL) test cases directly on graphical user interfaces (GUIs) with large language model (LLM) agents can reduce the cost of developing and maintaining test scripts. However, existing approaches use relatively general-purpose agent architectures, limiting their ability to exploit differences between LLMs across testing capabilities. We address this limitation with a five-agent framework that decomposes GUI test execution into specialized agents and enables capability-spe",
-      "link": "https://arxiv.org/abs/2611.35800v1"
+      "published": "2026-12-02T21:33:20Z",
+      "summary": "Large language models (LLMs) are increasingly used to translate schemas and procedural code when enterprises migrate from single-node relational databases to distributed SQL systems. Translation, however, addresses only syntax. When the target uses optimistic, serializable concurrency control, applications written for lock-based read-committed isolation encounter serialization aborts that the original code never handled, and these failures surface under production contention rather than in funct",
+      "link": "https://arxiv.org/abs/2612.04651v1"
     },
     {
-      "arxiv_id": "2611.35798v1",
-      "title": "RoboFACTS: A Declarative Experiment Design Framework for Multi-Robot Trials in Simulation and on Hardware",
+      "arxiv_id": "2612.04539v1",
+      "title": "ReGenSQL: A Hybrid Query Rewrite Framework with Genetic Improvement and Large Language Models",
       "authors": [
-        "Alejandro Lorite-Mora"
+        "Hassan Kandil",
+        "Carol Hanna",
+        "Justyna Petke"
       ],
-      "published": "2026-11-26T09:19:46Z",
-      "summary": "Results in multi-robot research come from trials, in simulation and with physical robots. The conditions of each trial are often tracked by hand, so a trial that did not run as declared can still count as evidence and change the reported result without anyone noticing. We present RoboFACTS (Factors, A Contract, and checked Trials in Simulation and on hardware), a declarative experiment design framework. The researcher declares the factors of an experiment, their levels, and the fields that every",
-      "link": "https://arxiv.org/abs/2611.35798v1"
+      "published": "2026-12-02T19:18:20Z",
+      "summary": "Optimising SQL query execution remains a core challenge in relational database systems, as semantically equivalent queries can differ in runtime by several orders of magnitude. Traditional optimisers often misestimate costs and fail to explore the full transformation space, while recent Large Language Model (LLM)-based approaches generate promising rewrites but typically settle on a single candidate without systematic search. This work presents ReGenSQL, a hybrid framework that integrates Geneti",
+      "link": "https://arxiv.org/abs/2612.04539v1"
     },
     {
-      "arxiv_id": "2611.35783v1",
-      "title": "WeaveMX: Zero-Code Orchestration of Structured Multi-Agent Systems for Asset Generation",
+      "arxiv_id": "2612.04126v1",
+      "title": "Standing on the Shoulders of Giants: Bug-Aware Automated GUI Testing via Retrieval Augmentation",
       "authors": [
-        "Martin Lukasiewycz"
+        "Mengzhuo Chen",
+        "Zhe Liu",
+        "Chunyang Chen",
+        "Junjie Wang",
+        "Boyu Wu",
+        "Jun Hu",
+        "Qing Wang"
       ],
-      "published": "2026-11-26T08:59:16Z",
-      "summary": "Single-prompt Large Language Model (LLM) inference works well for self-contained queries, but generating complex, multi-part digital assets requires coordinated multi-agent systems (MAS). Existing tools pull in two directions. Code-centric state graphs demand heavy engineering and costly optimization. Open-ended harnesses and single-agent loops avoid that cost, yet suffer from inconsistent runs, lossy handoffs, and poor visibility into progress. As a remedy, this paper presents WeaveMX (Multi-ag",
-      "link": "https://arxiv.org/abs/2611.35783v1"
+      "published": "2026-12-02T16:35:06Z",
+      "summary": "In software development, similar apps often encounter similar bugs due to shared functionalities and implementation methods. However, current automated GUI testing methods mainly focus on generating test scripts to cover more pages by analyzing the internal structure of the app, without targeted exploration of paths that may trigger bugs, resulting in low efficiency in bug discovery. Considering that a large number of bug reports on open source platforms can provide external knowledge for testin",
+      "link": "https://arxiv.org/abs/2612.04126v1"
     },
     {
-      "arxiv_id": "2611.35236v1",
-      "title": "CephMaestro: A Safety-Gated AI Agent for Natural-Language Ceph Storage Management",
+      "arxiv_id": "2612.04093v1",
+      "title": "Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information?",
       "authors": [
-        "Vladislav Esaulov",
-        "Lipeng Wan"
+        "Lang Gao",
+        "Shangxuan Chen",
+        "Jinghui Zhang",
+        "Chenxi Wang",
+        "Xiuying Chen"
       ],
-      "published": "2026-11-25T21:18:45Z",
-      "summary": "Managing Ceph storage clusters is challenging because operators must reason across interacting subsystems such as OSDs, placement groups, pools, CRUSH topology, and recovery behavior, and many tasks require multi-step diagnosis and careful verification. Large language models (LLMs) could reduce this burden through natural-language management, but two challenges arise. First, storage management is safety-critical: incorrect actions can cause outages, data loss, recovery storms, or severe client-I",
-      "link": "https://arxiv.org/abs/2611.35236v1"
+      "published": "2026-12-02T16:15:54Z",
+      "summary": "Domain-specific models often make repeated prediction errors on certain inputs -- mistakes that are hard to fix when data and technical support are limited. Can large language models (LLMs) repair these models by editing their weights directly? To test this, we introduce Bench-DoReMi, a benchmark of 65 faulty models across seven domains and three modalities. By varying tool access and information disclosure, we check whether LLM edits can fix targeted errors without hurting performance on other ",
+      "link": "https://arxiv.org/abs/2612.04093v1"
     },
     {
-      "arxiv_id": "2611.35039v1",
-      "title": "From Assistant to Agent: Understanding Failures in LLM-Based Systems for Penetration Testing",
+      "arxiv_id": "2612.03968v1",
+      "title": "Agentic program search for primordial black hole models in single-field inflation",
       "authors": [
-        "Zhuocheng Yu",
-        "Junqiang Li",
-        "Yangyang Mei",
-        "Weihong Han",
-        "Guandong Xu",
-        "Yanchun Zhang",
-        "Jiawei Zhang"
+        "Ze-Yu Peng",
+        "Qing-Yu Lan",
+        "Zhan-He Wang",
+        "Gen Ye",
+        "Jun Zhang",
+        "Yun-Song Piao"
       ],
-      "published": "2026-11-25T08:03:27Z",
-      "summary": "Large language models (LLMs) have enabled a new generation of systems for penetration testing, yet their practical capability boundaries remain poorly understood. Existing evaluations often emphasize successful end-to-end cases or aggregate completion rates, leaving intermediate exploit progress, failure processes, and the validity of reported successes insufficiently examined. We construct a controlled benchmark of 20 known-CVE exploitation tasks, each with explicit objectives, reference exploi",
-      "link": "https://arxiv.org/abs/2611.35039v1"
+      "published": "2026-12-02T15:03:48Z",
+      "summary": "A single-field model of inflation responsible for primordial black hole (PBH) dark matter while remaining consistent with the cosmic microwave background (CMB) is difficult to construct. In this paper, we automate this construction with AgenticEvolve (arXiv:2610.31326), our evolutionary program search framework driven by large language model (LLM) agents. Each run consists of several parallel searches, called islands, and on each island an agent carries out the search in a persistent session. Th",
+      "link": "https://arxiv.org/abs/2612.03968v1"
     },
     {
-      "arxiv_id": "2611.33748v1",
-      "title": "REFORGE: LLM-Assisted RTL Bug Repair with Structured Context and Verification Feedback",
+      "arxiv_id": "2612.03700v1",
+      "title": "Secure-Miner: Improving Secure Code Generation for LLMs by Mining Secure Coding Practices",
       "authors": [
-        "Tanvir Hossain",
-        "Sudipta Paria",
-        "Aidan Gleason Myers",
-        "Swarup Bhunia",
-        "Tamzidul Hoque"
+        "Junjie Li",
+        "Jinqiu Yang"
       ],
-      "published": "2026-11-25T04:08:43Z",
-      "summary": "Large language models (LLMs) can write and repair RTL, but successful compilation or testbench execution does not establish defect removal, behavioral preservation, security, or implementation feasibility. Existing LLM-based RTL repair methods often report a single repair rate without retaining separate evidence for these properties, limiting reproducible comparison and integration into hardware design flows. We present REFORGE, which, to our knowledge, is the first LLM-assisted RTL repair frame",
-      "link": "https://arxiv.org/abs/2611.33748v1"
+      "published": "2026-12-02T12:05:36Z",
+      "summary": "Most existing research on secure code generation for Large Language Models (LLMs) heavily relies on disclosed vulnerability reports or synthetic datasets for fine-tuning. This approach frequently overlooks the diverse, secure coding practices that emerge naturally during real-world software development. This paper bridges this gap by proposing a novel framework to automatically extract and leverage secure practices observed in the wild to enhance secure code generation, with a particular focus o",
+      "link": "https://arxiv.org/abs/2612.03700v1"
     },
     {
-      "arxiv_id": "2611.33015v1",
-      "title": "PORTA: Systematic Discovery of Vulnerabilities in Identity Brokers",
+      "arxiv_id": "2612.03558v1",
+      "title": "Code-as-Agent: A Meta-Agent Automatically Evolving T2I Agents as Executable Programs",
       "authors": [
-        "Zixu Zhou",
-        "Xiangyu Guo",
-        "Ilya Grishchenko",
-        "David Lie"
+        "Zhengqiang Zhang",
+        "Qiaosi Yi",
+        "Lingchen Sun",
+        "Xiangtao Kong",
+        "Rongyuan Wu",
+        "Lei Zhang"
       ],
-      "published": "2026-11-24T17:33:24Z",
-      "summary": "Identity brokers such as Keycloak, Vault, and Dex translate authentication proofs from an upstream identity provider into sessions for downstream services. Due to their central role in authentication and trust mediation, a single vulnerability in a broker compromises every downstream service behind it. In fact, recent incidents have demonstrated that even widely adopted platforms are not immune to such issues, highlighting the critical need for systematic analysis. To build such an analysis, thi",
-      "link": "https://arxiv.org/abs/2611.33015v1"
+      "published": "2026-12-02T10:14:50Z",
+      "summary": "Text-to-image (T2I) agents orchestrating multiple tools have recently attracted increasing attention. However, their reliance on hand-crafted tool chains hinders rapid iteration and limits the agent design space, leading to suboptimal performance. In this paper, we introduce **Code-as-Agent**, a meta-agent framework that represents a T2I agent as an executable program and automatically evolves it from a minimal seed into an increasingly capable agent program. Beginning with a program containing ",
+      "link": "https://arxiv.org/abs/2612.03558v1"
     },
     {
-      "arxiv_id": "2611.32676v1",
-      "title": "AI-Generated Code Issues: A Taxonomy from Repository Histories, AI Conversations, and Developer Interviews",
+      "arxiv_id": "2612.04441v1",
+      "title": "SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills",
       "authors": [
-        "Rosalia Tufano",
-        "Nargiz Humbatova",
-        "Daniele Bifolco",
-        "Gunel Jahangirova",
-        "Fiorella Zampetti",
-        "Massimiliano Di Penta",
-        "Paolo Tonella",
-        "Gabriele Bavota"
+        "Xiaokai Zhou",
+        "Qihang He",
+        "Keyao Ding",
+        "Zhongtao He",
+        "Yiwu Ren",
+        "Xirui Li",
+        "Yang Li",
+        "Peng Chen",
+        "James Cheng",
+        "Xiao Yan",
+        "Jiawei Jiang"
       ],
-      "published": "2026-11-24T14:22:11Z",
-      "summary": "Large language models (LLMs) are increasingly used to generate source code, yet the quality issues in such code remain only partially understood. Understanding these issues can help developers adapt quality assurance practices, such as code review and testing, to better detect problems that may be more common in AI-generated than in human-written code. We study how quality issues in AI-generated code manifest in real software development activities through a mixed-method empirical study that dra",
-      "link": "https://arxiv.org/abs/2611.32676v1"
+      "published": "2026-12-02T09:35:41Z",
+      "summary": "At Tencent, a large language model (LLM) agent automates training, evaluation, and deployment workflows on an enterprise machine learning (ML) platform. Its skills encode reusable task procedures, which must continually adapt to evolving tools, resources, and user requirements in production. Existing skill optimization methods assume clean task cases, directly actionable feedback, and a fixed evaluation set, none of which production provides. In this paper, we present SkillTide, which manages th",
+      "link": "https://arxiv.org/abs/2612.04441v1"
     },
     {
-      "arxiv_id": "2611.32381v1",
-      "title": "Does Research-Paper Context Improve LLM-Generated Quadruped Navigation? An Exploratory Simulation Study",
+      "arxiv_id": "2612.03203v1",
+      "title": "On Tool Use and Selection Under Ambiguity",
       "authors": [
-        "Barnabas Juhasz",
-        "Rolf Pfister"
+        "Charles Lovering",
+        "Adam Wiemerslage",
+        "Etha Tianze Hua",
+        "Michael Krumdick",
+        "Seth Ebner",
+        "Chris Tanner"
       ],
-      "published": "2026-11-24T10:46:28Z",
-      "summary": "Large language models can write competent robot navigation code, but not only does the research on the topic advance, a model may also, due to the volume of findings, fail to recall relevant findings and apply them to the task at hand. In this work, we test whether providing particular research papers as context improves the LLM-written navigation code for the Go2 quadruped, with the LLM (Claude Opus 5) and locomotion policy frozen. Specifically, we compare the navigation controllers the LLM wri",
-      "link": "https://arxiv.org/abs/2611.32381v1"
+      "published": "2026-12-02T05:37:55Z",
+      "summary": "Large Language Models (LLMs) saturate tool-use benchmarks, and everyday use is now commonplace. However, some practical frustrations remain: For tools with sparse documentation or undocumented tacit knowledge, performance lags. We hypothesize that models fully leverage the provided tool documentation, and that gaps in performance, even in difficult environments, correspond exactly to the missing information. Using simple data-retrieval settings, we introduce tool calling tasks where critical inf",
+      "link": "https://arxiv.org/abs/2612.03203v1"
     },
     {
-      "arxiv_id": "2611.32374v1",
-      "title": "Validating Multi-Model AI-Generated Acceptance Criteria in Requirements Engineering",
+      "arxiv_id": "2612.02273v1",
+      "title": "Does Training-Free Delegation Improve Cost Efficiency in Multi-Agent Software Engineering Systems? An Empirical Study",
       "authors": [
-        "Mateen Ahmed Abbasi",
-        "Petri Ihantola",
-        "Tommi Mikkonen",
-        "Niko Mäkitalo"
+        "Mootez Saad",
+        "Mohammad Masudur Rahman",
+        "Tushar Sharma"
       ],
-      "published": "2026-11-24T10:41:13Z",
-      "summary": "Large language models (LLMs) are increasingly used in software engineering to generate artifacts such as requirements, user stories, acceptance criteria, documentation, and code. Their use in requirements engineering raises important questions about correctness, traceability, and hallucination, especially because flawed specifications can affect later design, implementation, and verification activities. While much recent work on AI-assisted software engineering has focused on code generation and",
-      "link": "https://arxiv.org/abs/2611.32374v1"
+      "published": "2026-12-01T17:32:23Z",
+      "summary": "Large language model agents are increasingly used for software engineering (SE) tasks, but relying solely on frontier models incurs high costs. Prior work reduces these costs by delegating subtasks to cheaper models via learned routing policies, which require costly task-specific trajectory data, or fixed roles, which hinder generalizability. Consequently, little is known about training-free, role-free delegation across distinct SE tasks. We conduct a controlled empirical study comparing two set",
+      "link": "https://arxiv.org/abs/2612.02273v1"
     },
     {
-      "arxiv_id": "2611.32089v1",
-      "title": "Automated Smoke Testing for Multi-ending Game Quests via Large Language Models",
+      "arxiv_id": "2612.02053v1",
+      "title": "Analyzing and Clarifying Software Change Intentions via Project Asset Dependency Mining",
       "authors": [
-        "Jinyu Cai",
-        "Mingyue Zhang",
-        "Nianyu Li",
-        "Jinglue Xu",
-        "Tianshui Li",
-        "Jialong Li",
-        "Hitoshi Iba",
-        "Kenji Tei"
+        "Yingtao Fang",
+        "Zhi Jin",
+        "Tiankuo Zhao",
+        "Anshun Hu",
+        "Jia Li",
+        "Kui Liu",
+        "Dongming Jin",
+        "Linyu Li"
       ],
-      "published": "2026-11-24T07:12:39Z",
-      "summary": "Modern game quests are increasingly trending toward high freedom and multiple endings, making their design and testing more complex. Smoke testing in games aims to rapidly validate quest functionality, but existing automated testing approaches face critical limitations when handling quests with branching narratives, and multiple possible endings. These challenges result in insufficient exploration of endings, redundant action sequences, and prohibitively high interaction costs. To address these ",
-      "link": "https://arxiv.org/abs/2611.32089v1"
+      "published": "2026-12-01T15:35:34Z",
+      "summary": "Software changes are often initiated by Software Change Intentions (SCIs), expressed as brief natural-language statements. Developers must clarify these intentions by consulting project documents to recover the implementation context required for code changes. This process is time-consuming and prone to misunderstanding. Large language models (LLMs), even with retrieval-augmented generation, struggle to ground SCIs in project-specific knowledge because relevant information is heterogeneous and s",
+      "link": "https://arxiv.org/abs/2612.02053v1"
     },
     {
-      "arxiv_id": "2611.31993v1",
-      "title": "Not Just Any Example: Security Requirements and Fix Patterns for Guiding LLM Vulnerability Repair",
+      "arxiv_id": "2612.01715v1",
+      "title": "From Availability to Utility: Auditing Skill Uptake and Conversion in LLM Agents",
       "authors": [
-        "Zichen Liu",
-        "Liangyi Huang",
-        "Stanley Nguyen",
-        "Kha Tu Nguyen",
-        "Xinda Wang",
-        "Xusheng Xiao"
+        "Penghao Jiang",
+        "Jiayi Li",
+        "Jiaojiao Jiang",
+        "Yulei Sui",
+        "Xiao Cheng"
       ],
-      "published": "2026-11-24T05:45:50Z",
-      "summary": "Software vulnerabilities leave systems open to attack, and their remediation is often delayed. Large language models (LLMs) have advanced automated patch generation, yet passing functionality tests does not ensure that a patch enforces the security requirement the vulnerability violated. Existing vulnerability repair techniques rely on curated patterns or templates with limited coverage, leaving unclear which repair strategies carry over across vulnerabilities and how they can steer LLMs. We pre",
-      "link": "https://arxiv.org/abs/2611.31993v1"
+      "published": "2026-12-01T12:54:56Z",
+      "summary": "Reusable skills extend large language model agents with procedural instructions, code, and task-specific knowledge. Yet availability does not ensure utility. In realistic agent harnesses, an agent must discover a skill, interpret it, and translate its guidance into verifier-compliant actions. Many benchmarks directly provide task-matched skills and leave this uptake process unobserved. We present a controlled audit of clean skill availability across 87 tasks and four model families. Using 348 pa",
+      "link": "https://arxiv.org/abs/2612.01715v1"
     },
     {
-      "arxiv_id": "2611.30932v1",
-      "title": "Carried-Over and Agent-Native Threats in the Supply Chain of LLM Agent Skills",
+      "arxiv_id": "2612.01451v1",
+      "title": "Comparing Humans and LLMs in Software Engineering Research",
       "authors": [
-        "Kaixuan Li",
-        "Wenbo Guo",
-        "Sen Chen",
-        "Yang Liu"
+        "Marc Herrmann",
+        "Tolga Çakır",
+        "Michael Mircea",
+        "Elisa Schmid",
+        "Martin Obaidi",
+        "Kurt Schneider"
       ],
-      "published": "2026-11-23T16:20:29Z",
-      "summary": "Agent skills are reusable packages that extend a large language model (LLM) agent with scripts, third-party dependencies, and natural-language instructions. An agent builds a skill's arguments from user requests and untrusted external content, so a flaw left by a benign author can escalate a prompt injection to code execution. Existing studies target malicious skills or a single attack vector, and none tests whether an agent can reach such flaws. We present the first registry-scale empirical stu",
-      "link": "https://arxiv.org/abs/2611.30932v1"
+      "published": "2026-12-01T10:07:51Z",
+      "summary": "Empirical studies increasingly compare large language models (LLMs) with human performance in software engineering tasks. These studies use a wide range of evaluation practices and study designs, yet little is known about how such comparisons were designed, justified, and reported in practice. This is a problem because conclusions about LLM capability depend directly on assumptions about fairness, comparability, and evaluation. When these assumptions remain implicit or inconsistently documented,",
+      "link": "https://arxiv.org/abs/2612.01451v1"
     },
     {
-      "arxiv_id": "2611.30894v1",
-      "title": "Useful but Unwieldy: How Software Engineers Perceive the Design of Chain-of-Thought Explanations in Coding Agents",
+      "arxiv_id": "2612.01356v1",
+      "title": "VeriScope: Measuring Verification-Ready Verilog Artifacts",
       "authors": [
-        "Carlos Rafael Catalan",
-        "Lheane Marie Dizon",
-        "Patricia Nicole Monderin",
-        "Hyo Jin Do",
-        "Qiaosi Wang"
+        "Wei Zhang",
+        "Jian Yang",
+        "Jiajun Wu",
+        "Junhang Cheng",
+        "Chufan He",
+        "Yihang Lou",
+        "Xianglong Liu"
       ],
-      "published": "2026-11-23T15:57:22Z",
-      "summary": "Coding agents (CAs) powered by Large Language Models (LLMs) are increasingly integrated into software engineering (SE) workflows. As these CAs take up more tasks and responsibilities, it is imperative for software engineers to understand the CA's rationale behind its' decisions, also known as the chain-of-thought (CoT). During the interaction, some CAs are capable of showing this CoT as a separate message to users with the goal of providing transparency and explainability. However, its effective",
-      "link": "https://arxiv.org/abs/2611.30894v1"
+      "published": "2026-12-01T09:21:38Z",
+      "summary": "Large language models (LLMs) are increasingly used in hardware-oriented coding workflows, yet open resources for evaluating first-pass RTL beyond execution remain limited. We present VeriScope, an open benchmark and evaluation suite of 568 problems spanning basic combinational gates through module-level designs and a 95-task L4+ top-end slice (92 L4 system tasks plus 3 L5 stress tests). A developer agent receives a natural-language task brief, returns a single RTL draft, and that artifact is eva",
+      "link": "https://arxiv.org/abs/2612.01356v1"
     },
     {
-      "arxiv_id": "2611.30590v1",
-      "title": "POMA: Beyond Final Flags -- Process-Level Evaluation of Base LLMs in Vulnerability Exploitation",
+      "arxiv_id": "2612.01122v1",
+      "title": "HandsOffBench: Can Agents Autonomously Complete Everyday Projects from Start to Finish?",
       "authors": [
-        "Gufeng Zhang",
-        "Yiru Zhao",
-        "Shengyu Liu",
-        "Weichen Yan",
-        "Xingwang Xiang",
-        "Yiran Ma",
-        "Benxiao Tang",
-        "Lei Zhao",
-        "Jinxin Ma"
-      ],
-      "published": "2026-11-23T12:31:14Z",
-      "summary": "As large language models (LLMs) evolve from text generation to autonomous software-engineering execution, automated vulnerability exploitability verification has emerged as a vital frontier in software quality assurance and security validation. Existing security benchmarks, however, largely judge models by binary pass/fail outcomes or coarse stage milestones. Such outcome-centric scoring obscures fine-grained failure dynamics across long-horizon execution and conflates the intrinsic capability o",
-      "link": "https://arxiv.org/abs/2611.30590v1"
-    },
-    {
-      "arxiv_id": "2611.30350v1",
-      "title": "RepoClean: Evaluating Coding Agents on Repository-Level Obsolete Code Cleanup",
-      "authors": [
-        "Hongyixuan Yuan",
-        "Qixing Zhou",
-        "Pengcheng Huang",
-        "Qingshuo Ni",
-        "Runsong Zhao",
-        "Shaokai He",
-        "Xiangpeng Li",
-        "Deqiang Ouyang"
-      ],
-      "published": "2026-11-23T09:22:53Z",
-      "summary": "Large language model (LLM) agents have demonstrated strong repository-level programming capabilities. However, as software evolves, repository code may become redundant or obsolete, increasing maintenance costs and potentially introducing functional issues. Agents must therefore identify and remove unnecessary code safely, yet autonomous repository-level code cleanup remains insufficiently evaluated in isolation. To evaluate this capability, we introduce RepoClean, a benchmark of 200 cleanup tas",
-      "link": "https://arxiv.org/abs/2611.30350v1"
-    },
-    {
-      "arxiv_id": "2611.29942v1",
-      "title": "LLM-Assisted Software Migration: from Module-Level Transformation to Repository-Level Integration",
-      "authors": [
-        "Yanan Zhang",
-        "Shengqi Liu",
-        "Tao Zhang",
-        "Yidi Liu",
-        "Alan Tang",
-        "Hailong Chen",
-        "Yantao Jia"
-      ],
-      "published": "2026-11-23T03:02:55Z",
-      "summary": "Software migration adapts an existing implementation to a new language, version, API, framework, or platform while preserving its behavior. Large language models (LLMs) succeed on individual functions and modules, but this success does not readily carry over to entire repositories, particularly deployable applications. This survey reviews LLM-assisted migration from module-level transformation to repository-level integration, culminating in the delivery of complete applications. We analyze 96 so",
-      "link": "https://arxiv.org/abs/2611.29942v1"
-    },
-    {
-      "arxiv_id": "2611.29853v1",
-      "title": "Landscape and Taxonomy of Prompt Engineering Patterns in Software Engineering",
-      "authors": [
-        "Yuya Sasaki",
-        "Hironori Washizaki",
-        "Jialong Li",
-        "Nobukazu Yoshioka",
-        "Naoyasu Ubayashi",
-        "Yoshiaki Fukazawa"
-      ],
-      "published": "2026-11-23T00:23:04Z",
-      "summary": "Advancements in large language models (LLMs) have enhanced their ability to handle ambiguous user instructions. However, effective prompt patterns remain crucial for usability and comprehension. This article presents a taxonomy of prompt engineering patterns for software engineering. It is based on a systematic literature review that was conducted in early 2023, when LLMs still faced significant limitations in context length and inference capabilities. Our study explores techniques that enhance ",
-      "link": "https://arxiv.org/abs/2611.29853v1"
-    },
-    {
-      "arxiv_id": "2611.29822v1",
-      "title": "Can Vibe Coding Produce Accessible Websites: An Empirical Study on LLM Coding Agents and Skills",
-      "authors": [
-        "Syed Fatiul Huq",
-        "Md. Asif Haider",
-        "Abu Jafar Saifullah",
-        "Thomas Zimmermann",
-        "Sam Malek"
-      ],
-      "published": "2026-11-22T23:00:38Z",
-      "summary": "Large language model (LLM) coding agents increasingly allow developers and non-professionals to create websites through natural-language instructions, with limited inspection of the generated source code. Although this ``vibe coding'' workflow lowers barriers to software creation, it may also propagate accessibility defects at scale. We investigate the accessibility of websites generated end-to-end by contemporary coding agents and whether agent-level accessibility interventions improve their ou",
-      "link": "https://arxiv.org/abs/2611.29822v1"
-    },
-    {
-      "arxiv_id": "2611.29800v1",
-      "title": "Generating Safety-Critical Driving Scenarios from Role-Typed Signal Temporal Logic Specifications Drafted by Large Language Models",
-      "authors": [
-        "Zifan Zeng",
-        "Qunli Zhang",
-        "Peng Wang",
-        "Shiming Liu",
-        "Feng Liu",
-        "Zheng Hu"
-      ],
-      "published": "2026-11-22T22:04:15Z",
-      "summary": "Safety-critical scenarios are rare in recorded driving and must be generated to test and train motion planners of automated vehicles. In guided diffusion models, each scenario type needs its own weighted objective, separate from the validity check. Optimized together with the attacker, the vehicle under test can cancel the attack or draw it toward itself. We state each scenario as a signal temporal logic specification with clauses typed by role. Every clause names the agent it may change and the",
-      "link": "https://arxiv.org/abs/2611.29800v1"
-    },
-    {
-      "arxiv_id": "2611.29727v1",
-      "title": "Admitted Is Not Effective: Lessons from a Notary-Gated Retrospective Loop in an Agentic Pipeline",
-      "authors": [
-        "Lo Gullstrand Heander",
-        "Emma Söderberg",
-        "Christofer Rydenfält"
-      ],
-      "published": "2026-11-22T19:45:52Z",
-      "summary": "Agentic software development pipelines with frozen prompts can repeat the same mistakes across pull requests (PRs), yet ungoverned additions to instruction files grow without bound and do not generally improve task success. We present a retrospective loop for a four-stage large language model (LLM) pipeline in which a Retrospective agent proposes edits to learned rules every ten PRs and a Notary admits, merges, or rejects them while recording each decision in a provenance ledger. In a pre-regist",
-      "link": "https://arxiv.org/abs/2611.29727v1"
-    },
-    {
-      "arxiv_id": "2611.29321v2",
-      "title": "Multi-Agent Coordinated Method-Level Refactoring of Rust Code",
-      "authors": [
-        "Yijian Zheng",
+        "Yuxin Chen",
+        "Zhengzhou Cai",
         "Yi Zhang",
-        "Juyuan Zhang",
-        "Di Cui"
+        "Ziang Ye",
+        "Yaorui Shi",
+        "Mayongyi Jin",
+        "Yaqi Huo",
+        "Fan Wu",
+        "An Wang",
+        "Hansi Yang",
+        "Xi Su",
+        "Yueqing Sun",
+        "Xierui Song",
+        "Xiang Wang",
+        "An Zhang",
+        "Tat-Seng Chua"
       ],
-      "published": "2026-11-22T08:34:05Z",
-      "summary": "As Rust codebases evolve, developers refactor code to reduce duplication, simplify complex methods, and keep related functionality together. Developers can make these changes manually or use IDE assists for supported operations, then check the resulting code with compiler diagnostics and tests. Method-level refactoring in Rust must preserve observable behavior while accounting for ownership, borrowing, and lifetimes. We present a large language model (LLM)-based workflow for extracting, inlining",
-      "link": "https://arxiv.org/abs/2611.29321v2"
+      "published": "2026-12-01T06:53:42Z",
+      "summary": "Large language models are increasingly deployed as general-purpose assistants to fulfill everyday user requests across applications and services. As their performance on individual tasks improves, a central question is whether agents can reliably complete entire everyday projects without further human intervention. We introduce HandsOffBench, a benchmark comprising 32 everyday projects in a dynamic simulated world featuring 70 web applications, 194 stateful services, and code execution environme",
+      "link": "https://arxiv.org/abs/2612.01122v1"
+    },
+    {
+      "arxiv_id": "2612.01110v1",
+      "title": "Codit-Bench - Can Large Language Models Find Bugs in Code Auditing?",
+      "authors": [
+        "Yuesong Feng",
+        "Zheng Zhang",
+        "Haoran Ding",
+        "Zhaoguo Wang"
+      ],
+      "published": "2026-12-01T06:50:01Z",
+      "summary": "Large language models (LLMs) are increasingly used in code auditing, yet their ability to find unknown bugs remains insufficiently evaluated. Existing benchmarks emphasize fixing known bugs, reviewing code changes, or exposing bugs through execution and repair. We introduce Codit-Bench to evaluate models' ability to find bugs in code auditing. An automated pipeline converts real GitHub issues and linked pull requests into tasks with bounded call graphs, behavioral specifications, and hidden grou",
+      "link": "https://arxiv.org/abs/2612.01110v1"
     }
   ],
   "new_articles": [
     {
-      "arxiv_id": "2611.37342v1",
-      "title": "From Domain Knowledge to Composable Reactive Code: LLM-Assisted Development with Scenario-Based Programming",
+      "arxiv_id": "2612.07652v1",
+      "title": "\"The Secret Is in the Sauce\": Partitioning Agent Skills to Protect Core Logic",
       "authors": [
-        "Adiel Ashrov",
-        "Tom Yaacov",
-        "Guy Katz"
+        "Qianli Wang",
+        "Huayong Wan",
+        "Yufei Ning",
+        "Junchao Wu",
+        "Boyang Ma",
+        "Lei Zhang",
+        "Biwei Yan",
+        "Yue Zhang"
       ],
-      "published": "2026-11-27T12:15:20Z",
-      "summary": "Reactive systems must continuously respond to events and coordinate interacting behaviors, making code generation challenging: reliability depends not only on individual components but on how they compose at runtime. We investigate Scenario-Based Programming (SBP) in two complementary roles: as a structured medium for communicating domain knowledge to a Large Language Model (LLM), and as the target paradigm for generated extensions. We implement the Taki card game in SBP and ask an LLM to genera",
-      "link": "https://arxiv.org/abs/2611.37342v1"
+      "published": "2026-12-04T15:28:55Z",
+      "summary": "Agent Skills enable large language model (LLM) agents to reuse domain expertise, but distributing Skills exposes proprietary logic, while hosting entire Skills remotely increases seller-side computational costs. Our key insight is that a Skill's core functionalities directly realize its advertised capabilities and can be separated from auxiliary operations. We present SkillSplit, a framework that automatically partitions existing Agent Skills to protect core functionalities while preserving loca",
+      "link": "https://arxiv.org/abs/2612.07652v1"
     },
     {
-      "arxiv_id": "2611.37105v1",
-      "title": "LineageForge: Large Language Model for Constructing Verifiable Smart Contract Vulnerability Datasets at Scale",
+      "arxiv_id": "2612.06881v1",
+      "title": "Do Execution Profiles Help LLMs Optimize Code? A Controlled Study with Open-Weight Models",
       "authors": [
-        "Yucheng Huang",
-        "Jinbo Wen",
-        "Jiawen Kang",
-        "Tenghui Huang",
+        "Nafis Tahmid",
+        "Mohammad Sadat Hossain",
+        "Rifat Shahriyar"
+      ],
+      "published": "2026-12-04T05:09:15Z",
+      "summary": "Large language models (LLMs) can optimize code by identifying inefficient operations and generating faster alternatives. Scalene, a Python performance profiler, identifies costly operations by showing where execution time is spent. We develop a benchmark and evaluation framework to examine when profiling improves optimization, including when models can revise earlier attempts using execution feedback. Six open-weight models optimize 20 Python functions with bottlenecks that are apparent or hidde",
+      "link": "https://arxiv.org/abs/2612.06881v1"
+    },
+    {
+      "arxiv_id": "2612.06859v1",
+      "title": "How Far Is a Local Self-Adaptive Agent from Frontier Models on Scientific Code?",
+      "authors": [
+        "Wannita Takerngsaksiri",
+        "Manya Mahajan",
+        "Scott Barnett"
+      ],
+      "published": "2026-12-04T04:39:51Z",
+      "summary": "Autonomous research agents built on large language models (LLMs) now generate the code behind scientific results, and such code often runs yet is scientifically wrong. To mitigate this, in software engineering, iterative code refinement, which later evolved into self-adaptive agents, is known to improve results on unit-test benchmarks. However, little has been measured on scientific code. In addition, while frontier models lead across benchmarks, open-weight models that run locally have grown ca",
+      "link": "https://arxiv.org/abs/2612.06859v1"
+    },
+    {
+      "arxiv_id": "2612.06203v1",
+      "title": "Cost-Effective Maintenance of Requirements-Test Alignment via Quantized LLMs",
+      "authors": [
+        "Erik Lindstrand",
+        "Michal Spano",
+        "Mariia Zabolotnia",
+        "Francisco Gomes de Oliveira Neto"
+      ],
+      "published": "2026-12-03T18:17:59Z",
+      "summary": "Large Language Models (LLMs) have recently shown promise for automating requirements-test (RT) trace generation, a task that supports software maintenance and evolution by maintaining alignment between requirements and testing artifacts. However, the computational cost of deploying full-precision LLMs can limit their practical use in development environments. In this paper, we investigate whether quantized LLMs, which use lower-precision weights to reduce memory and computational requirements an",
+      "link": "https://arxiv.org/abs/2612.06203v1"
+    },
+    {
+      "arxiv_id": "2612.06141v1",
+      "title": "USC AIHub: Design and Empirical Characterization of Shared Generative AI Infrastructure for Higher Education",
+      "authors": [
+        "Nathan Elger",
+        "Jun Zhou",
+        "Ben Torkian",
+        "Adam Frederiksen",
+        "Myk Milligan",
+        "Bob Doran",
+        "David Reddy",
+        "Beth Woods",
+        "Harry Jenkins",
+        "Chris Drake",
+        "Austin Blackwell",
+        "Paul Sagona"
+      ],
+      "published": "2026-12-03T17:39:34Z",
+      "summary": "Universities face growing demand for generative AI while managing constraints in GPU capacity, service governance, and model integration. We present USC AIHub, a university-hosted generative AI service integrating Open WebUI, LiteLLM, Ollama, and vLLM on a server equipped with four NVIDIA H100 GPUs. We characterize the platform through four representative workload families: academic question answering, agentic programming, retrieval-augmented generation (RAG), and multimodal image understanding,",
+      "link": "https://arxiv.org/abs/2612.06141v1"
+    },
+    {
+      "arxiv_id": "2612.05953v1",
+      "title": "TraceMetis: Towards Agent Comprehensibility",
+      "authors": [
+        "Zhao Zhang",
+        "Chao Peng",
+        "Peijie Dong",
+        "Laiheng Song",
+        "Guoqing Wang",
+        "Hande Dong",
+        "Qiang Lin",
+        "Yingfei Xiong"
+      ],
+      "published": "2026-12-03T15:45:50Z",
+      "summary": "Large language model (LLM) agents now carry out tasks that span hundreds of steps over hours or days, and people increasingly review such runs only at milestones or after they finish. To trust a run, a reviewer must tell which subgoals the agent pursued, which attempts failed, why it changed approach, and what caveats qualify its result; we call this property agent comprehensibility. The trace of a run records every action, yet it answers none of these questions directly: it interleaves actions ",
+      "link": "https://arxiv.org/abs/2612.05953v1"
+    },
+    {
+      "arxiv_id": "2612.05714v1",
+      "title": "Optimizing LLM Inference on Heterogeneous Edge SoCs with Operator-Level Controls",
+      "authors": [
+        "Hanzhang Ma",
+        "Qianjun Zheng",
+        "Bohua Zou",
+        "Debayan Roy",
+        "Sudeep Kanav",
+        "Binqi Sun",
+        "Lin Wang",
+        "Yutao Liu"
+      ],
+      "published": "2026-12-03T13:54:06Z",
+      "summary": "On-device large language model (LLM) inference on heterogeneous edge systems-on-chip (SoCs) can improve privacy, latency, and energy efficiency. However, efficiently exploiting CPU-NPU heterogeneity is challenging because matrix multiplication (MM) performance varies substantially across tensor geometries and accelerator configurations, while NPU execution may also face limited accelerator-addressable memory. We present a two-stage framework for shape-aware MM placement in edge LLM inference. St",
+      "link": "https://arxiv.org/abs/2612.05714v1"
+    },
+    {
+      "arxiv_id": "2612.05686v1",
+      "title": "Uncovering Device-Effect Authorization Inconsistencies in MCP-Based IoT Systems",
+      "authors": [
+        "Boyang Ma",
+        "Jinku Li",
         "Ming Li",
-        "Chengjun Cai",
-        "Hongfa Ding",
-        "Shuyuan Lin"
+        "Jiasi Weng",
+        "Yue Zhang"
       ],
-      "published": "2026-11-27T09:01:19Z",
-      "summary": "Smart contract vulnerabilities pose serious security risks to decentralized applications. Given that deployed smart contract code is generally immutable, detecting vulnerabilities before deployment is crucial. Smart Contract Vulnerability (SCV) datasets play a key role in developing and evaluating vulnerability detection tools. Existing SCV datasets are commonly constructed through tool-based labeling, manual curation, or predefined vulnerability injection. However, these approaches face three k",
-      "link": "https://arxiv.org/abs/2611.37105v1"
+      "published": "2026-12-03T13:37:15Z",
+      "summary": "The Model Context Protocol (MCP) enables large language model (LLM) agents to interact with Internet of Things (IoT) devices through standardized tools. However, authorizing tool invocations does not necessarily authorize their resulting device effects. Discrepancies in execution paths, operation semantics, and authorization states may produce unauthorized effects, a problem we term device-effect authorization inconsistency. We present MICE, an automated detection framework that recovers tool-to",
+      "link": "https://arxiv.org/abs/2612.05686v1"
     },
     {
-      "arxiv_id": "2611.37035v1",
-      "title": "ChainVul: A Root-Cause-Chain-Based Vulnerability Benchmark for Precise LLM and Agent Assessment",
+      "arxiv_id": "2612.05484v1",
+      "title": "Can LLM Agents Program Model Safety? Exploring Autonomous Safety Control in Weight Space",
       "authors": [
-        "Tiantian Sun",
-        "Yuyang Xie",
-        "Jinlong He",
-        "Shixin Zhang",
-        "Jiwei Yan",
-        "Jun Yan",
-        "Jian Zhang"
+        "Junchi Chen",
+        "Changtao Miao",
+        "Zhenchao Jin",
+        "Yuxiao Xiang",
+        "Kaichao Jiang",
+        "Haojie Yuan",
+        "Qi Chu",
+        "Tao Gong",
+        "Nenghai Yu"
       ],
-      "published": "2026-11-27T08:00:29Z",
-      "summary": "Large language models (LLMs) and agents are increasingly adopted for vulnerability detection, yet precisely evaluating their effectiveness on real-world vulnerabilities remains challenging. Existing benchmarks suffer from two major limitations: (1) unclear boundaries of complete vulnerability relevant code contexts, and (2) coarse-grained metrics for judging detection results. These limitations hinder the reliable evaluation of vulnerability detection results produced by LLMs and agents. To addr",
-      "link": "https://arxiv.org/abs/2611.37035v1"
+      "published": "2026-12-03T11:09:57Z",
+      "summary": "Safety alignment in large language models remains fragile under parameter changes. While existing weight interventions rely on researcher-designed procedures, open weights and code execution enable LLM agents to autonomously explore target-specific edits. We investigate whether general-purpose agents can autonomously modify a model's safety behavior via gradient-free weight interventions while preserving normal task capabilities. We propose Autonomous Safety Control, a reusable framework built a",
+      "link": "https://arxiv.org/abs/2612.05484v1"
     },
     {
-      "arxiv_id": "2611.36967v1",
-      "title": "Which Link Should I Look At First?: Automated Link Ranking in Code Reviews",
+      "arxiv_id": "2612.05192v1",
+      "title": "Test-Centric Code Generation: Enhancing Test Diversity, Reliability, and Utilization",
       "authors": [
-        "Panya Trakoolgerntong",
-        "Arus Thienmee",
-        "Patsathorn Chadbantern",
-        "Chaiyong Ragkhitwetsagul",
-        "Morakot Choetkiertikul",
-        "Tao Xiao",
-        "Patanamon Thongtanunam",
-        "Yasutaka Kamei"
+        "Chaohang Wen",
+        "Zhao Tian",
+        "Shiqi Kuang",
+        "Chaofan Tao",
+        "Shaowei Wang",
+        "Xiaohui Li",
+        "Haoli Bai",
+        "Lifeng Shang",
+        "Junjie Chen"
       ],
-      "published": "2026-11-27T06:31:24Z",
-      "summary": "Pull requests (PRs) on GitHub often include hyperlinks to issues, commits, and documentation that reviewers must manually inspect, which can lead to context switching and increased cognitive load. We conduct an empirical study of 486,423 PRs from 50 popular GitHub repositories and find that hyperlinks are pervasive, with an average of 4.69 links per PR description and a highly skewed distribution. Motivated by these findings, we propose an automated approach that ranks the links within a PR desc",
-      "link": "https://arxiv.org/abs/2611.36967v1"
+      "published": "2026-12-03T08:01:44Z",
+      "summary": "Large Language Models (LLMs) have made significant progress in code generation, yet the correctness of generated code remains a major challenge, particularly for complex programming tasks. Test-driven code generation offers a promising solution by leveraging automatically generated tests to guide code generation and verification. However, existing approaches often suffer from insufficient test correctness, limited test diversity, and inadequate utilization of test information. To address these l",
+      "link": "https://arxiv.org/abs/2612.05192v1"
     },
     {
-      "arxiv_id": "2611.36559v1",
-      "title": "Reinforcement Building: Toward Self-Improving Harnesses for Defensive Software Security Agents",
+      "arxiv_id": "2612.05155v1",
+      "title": "Garbage In, Verified Out When the Verifier Is Wrong",
       "authors": [
-        "Amine Lbath",
-        "Aurelien Delaitre",
-        "Vadim Okun",
-        "Massih-Reza Amini"
+        "Kervin Joshua Lucas",
+        "Inhi Kim"
       ],
-      "published": "2026-11-26T18:55:06Z",
-      "summary": "Large language model (LLM) agents have become capable of discovering and exploiting vulnerabilities in real-world software with limited human intervention. This widens an asymmetry that already favors attackers, who need a single overlooked vulnerability, whereas defenders must find and fix vulnerabilities before they are exploited. Defenders therefore need markedly better defensive repair agents to keep up with the growing number of discovered vulnerabilities. With each new generation of models",
-      "link": "https://arxiv.org/abs/2611.36559v1"
+      "published": "2026-12-03T07:31:58Z",
+      "summary": "A growing family of AI systems lets a large language model propose an answer and accepts it only after an external checker, called a verifier, approves it. The design assumes that the verifier is right. This retrospective case study examines a pipeline for repairing household travel-survey records in which the verifier was wrong, because a data-loading defect made it compute travel speeds from a column that did not hold trip distance. Its speed alerts therefore asserted violations that the data ",
+      "link": "https://arxiv.org/abs/2612.05155v1"
     },
     {
-      "arxiv_id": "2611.36552v1",
-      "title": "Agent Smith in Action: Internet-scale, Automated Security Analysis of MCP Tools",
+      "arxiv_id": "2612.05131v1",
+      "title": "PathConFuzz: Constraint-Guided Fuzzing via Path Analysis for Web Applications",
       "authors": [
-        "Mingming Zha",
-        "Ying Li",
-        "Yuan Tian",
-        "XiaoFeng Wang"
+        "Xiarun Chen",
+        "Jiaxing Xu",
+        "Chenhui Cui",
+        "Chunrong Fang",
+        "Wenjun Wu",
+        "Weiping Wen",
+        "Tao Li",
+        "Rubing Huang",
+        "Tsong Yueh Chen"
       ],
-      "published": "2026-11-26T18:49:35Z",
-      "summary": "The Model Context Protocol (MCP) has rapidly emerged as a common interface through which AI applications and agents connect to external tools, raising a software-engineering challenge for security analysis: independently developed tools are often composed at run time by a large language model (LLM) or a user through files, shared state, parameters, and conversational context, allowing exploitable tool chains to arise even when each individual tool appears benign. These implicit cross-tool depend",
-      "link": "https://arxiv.org/abs/2611.36552v1"
+      "published": "2026-12-03T07:14:43Z",
+      "summary": "Automated vulnerability detection is essential for web application security. Although fuzzing is widely adopted, complex structural and semantic constraints cause existing fuzzers to generate invalid inputs that fail to reach sensitive operations. Static analysis identifies candidate paths to sensitive operations, yet reports only potential reachability rather than concrete triggering inputs or confirmed exploitability. While large language models (LLMs) can extract implicit constraints, applyin",
+      "link": "https://arxiv.org/abs/2612.05131v1"
     },
     {
-      "arxiv_id": "2611.36449v1",
-      "title": "Why Johnny Can't Vibe: The Competence Paradox of AI-Assisted Software Development",
+      "arxiv_id": "2612.05071v1",
+      "title": "Are They Really Multi-Agent? Architectures, Claims, and Containers in LangGraph Systems",
       "authors": [
-        "Sabbir Bin Abdul Latif",
-        "Md Raihan",
-        "Md. Mahfuzul Ahsan",
-        "MD. Fakhruddin Gazzali",
-        "Jannatun Noor"
+        "Meriem Mastouri",
+        "Emna Ksontini",
+        "Amine Barrak"
       ],
-      "published": "2026-11-26T17:35:42Z",
-      "summary": "Large Language Models generate code, but not the responsibility that writing it carried, so the effort AI-assisted development was meant to remove moves elsewhere. We studied where, via a mixed-methods study of Bangladeshi developers: 116 survey respondents, plus contextual inquiry and interviews with 14 developers building an application with their own tools. Developers moved planning into files the agent reads automatically, drew deliberate delegation boundaries, treated token cost as an activ",
-      "link": "https://arxiv.org/abs/2611.36449v1"
+      "published": "2026-12-03T06:19:48Z",
+      "summary": "Large language model (LLM) agents are increasingly shaping software frameworks, benchmarks, and deployment platforms. However, the distinction between workflows and agents remains inconsistent, and little is known about how multi-agent systems are actually implemented, described, and deployed. In this paper, we conduct an empirical study of 443 open-source LangGraph systems that ship deployment artifacts. We examine their source-level architectures, compare implemented architectures with reposit",
+      "link": "https://arxiv.org/abs/2612.05071v1"
     },
     {
-      "arxiv_id": "2611.35997v1",
-      "title": "Memory Matters, but Retrieval Is Not Enough: An Empirical Study of Memory Systems",
+      "arxiv_id": "2612.04670v1",
+      "title": "VeriMig: A Verification-Gated LLM Framework for Sybase ASE to SQL Server Migration",
       "authors": [
-        "Muhammad Waseem",
-        "Md Nasir Uddin Shuvo",
-        "Md Aidul Islam",
-        "Sampo Autio",
-        "Juho Poteri",
-        "Arto Salminen",
-        "Pekka Abrahamsson"
+        "Prasad Manda",
+        "Sharath Chandra Kampili",
+        "Pramod Begur Nagaraj"
       ],
-      "published": "2026-11-26T12:19:12Z",
-      "summary": "Large language model (LLM)-based systems increasingly use external memory to retain and reuse information across iterative interactions. This capability is relevant to AI-supported software evolution and engineering workflows, in which later steps depend on earlier decisions, constraints, and intermediate results. However, evidence remains limited about whether implemented memory systems improve performance on interdependent tasks or mainly increase retrieval activity. We conduct a matched compa",
-      "link": "https://arxiv.org/abs/2611.35997v1"
+      "published": "2026-12-02T21:51:27Z",
+      "summary": "Large language models (LLMs) can translate SAP Adaptive Server Enterprise (ASE) Transact-SQL to Microsoft SQL Server, but a translation that compiles may still behave differently. We present VeriMig, a framework that checks each translation with four gates: deployment, a lint for remaining ASE constructs, differential execution against a reviewed reference translation, and data reconciliation. Only the first two gates give feedback to the model's repair loop, so the references never shape the tr",
+      "link": "https://arxiv.org/abs/2612.04670v1"
     },
     {
-      "arxiv_id": "2611.35800v1",
-      "title": "Specializing LLM Agents for Natural Language GUI Test Execution",
+      "arxiv_id": "2612.04651v1",
+      "title": "Isolation-Aware Migration from Legacy Relational Databases to Distributed SQL: Measuring and Containing Transaction Retry Risk in AI-Assisted Modernization",
       "authors": [
-        "Ange Bardet",
-        "Moncef Zermache",
-        "Alexis Thomas",
-        "Arthur Gonzalez",
-        "Damien Nortier",
-        "Tom Millerat",
-        "Sébastien Salva",
-        "Redha Taguelmimt"
+        "Sharath Chandra Kampili"
       ],
-      "published": "2026-11-26T09:21:43Z",
-      "summary": "Executing natural language (NL) test cases directly on graphical user interfaces (GUIs) with large language model (LLM) agents can reduce the cost of developing and maintaining test scripts. However, existing approaches use relatively general-purpose agent architectures, limiting their ability to exploit differences between LLMs across testing capabilities. We address this limitation with a five-agent framework that decomposes GUI test execution into specialized agents and enables capability-spe",
-      "link": "https://arxiv.org/abs/2611.35800v1"
+      "published": "2026-12-02T21:33:20Z",
+      "summary": "Large language models (LLMs) are increasingly used to translate schemas and procedural code when enterprises migrate from single-node relational databases to distributed SQL systems. Translation, however, addresses only syntax. When the target uses optimistic, serializable concurrency control, applications written for lock-based read-committed isolation encounter serialization aborts that the original code never handled, and these failures surface under production contention rather than in funct",
+      "link": "https://arxiv.org/abs/2612.04651v1"
     },
     {
-      "arxiv_id": "2611.35798v1",
-      "title": "RoboFACTS: A Declarative Experiment Design Framework for Multi-Robot Trials in Simulation and on Hardware",
+      "arxiv_id": "2612.04539v1",
+      "title": "ReGenSQL: A Hybrid Query Rewrite Framework with Genetic Improvement and Large Language Models",
       "authors": [
-        "Alejandro Lorite-Mora"
+        "Hassan Kandil",
+        "Carol Hanna",
+        "Justyna Petke"
       ],
-      "published": "2026-11-26T09:19:46Z",
-      "summary": "Results in multi-robot research come from trials, in simulation and with physical robots. The conditions of each trial are often tracked by hand, so a trial that did not run as declared can still count as evidence and change the reported result without anyone noticing. We present RoboFACTS (Factors, A Contract, and checked Trials in Simulation and on hardware), a declarative experiment design framework. The researcher declares the factors of an experiment, their levels, and the fields that every",
-      "link": "https://arxiv.org/abs/2611.35798v1"
+      "published": "2026-12-02T19:18:20Z",
+      "summary": "Optimising SQL query execution remains a core challenge in relational database systems, as semantically equivalent queries can differ in runtime by several orders of magnitude. Traditional optimisers often misestimate costs and fail to explore the full transformation space, while recent Large Language Model (LLM)-based approaches generate promising rewrites but typically settle on a single candidate without systematic search. This work presents ReGenSQL, a hybrid framework that integrates Geneti",
+      "link": "https://arxiv.org/abs/2612.04539v1"
     },
     {
-      "arxiv_id": "2611.35783v1",
-      "title": "WeaveMX: Zero-Code Orchestration of Structured Multi-Agent Systems for Asset Generation",
+      "arxiv_id": "2612.04126v1",
+      "title": "Standing on the Shoulders of Giants: Bug-Aware Automated GUI Testing via Retrieval Augmentation",
       "authors": [
-        "Martin Lukasiewycz"
+        "Mengzhuo Chen",
+        "Zhe Liu",
+        "Chunyang Chen",
+        "Junjie Wang",
+        "Boyu Wu",
+        "Jun Hu",
+        "Qing Wang"
       ],
-      "published": "2026-11-26T08:59:16Z",
-      "summary": "Single-prompt Large Language Model (LLM) inference works well for self-contained queries, but generating complex, multi-part digital assets requires coordinated multi-agent systems (MAS). Existing tools pull in two directions. Code-centric state graphs demand heavy engineering and costly optimization. Open-ended harnesses and single-agent loops avoid that cost, yet suffer from inconsistent runs, lossy handoffs, and poor visibility into progress. As a remedy, this paper presents WeaveMX (Multi-ag",
-      "link": "https://arxiv.org/abs/2611.35783v1"
+      "published": "2026-12-02T16:35:06Z",
+      "summary": "In software development, similar apps often encounter similar bugs due to shared functionalities and implementation methods. However, current automated GUI testing methods mainly focus on generating test scripts to cover more pages by analyzing the internal structure of the app, without targeted exploration of paths that may trigger bugs, resulting in low efficiency in bug discovery. Considering that a large number of bug reports on open source platforms can provide external knowledge for testin",
+      "link": "https://arxiv.org/abs/2612.04126v1"
     },
     {
-      "arxiv_id": "2611.35236v1",
-      "title": "CephMaestro: A Safety-Gated AI Agent for Natural-Language Ceph Storage Management",
+      "arxiv_id": "2612.04093v1",
+      "title": "Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information?",
       "authors": [
-        "Vladislav Esaulov",
-        "Lipeng Wan"
+        "Lang Gao",
+        "Shangxuan Chen",
+        "Jinghui Zhang",
+        "Chenxi Wang",
+        "Xiuying Chen"
       ],
-      "published": "2026-11-25T21:18:45Z",
-      "summary": "Managing Ceph storage clusters is challenging because operators must reason across interacting subsystems such as OSDs, placement groups, pools, CRUSH topology, and recovery behavior, and many tasks require multi-step diagnosis and careful verification. Large language models (LLMs) could reduce this burden through natural-language management, but two challenges arise. First, storage management is safety-critical: incorrect actions can cause outages, data loss, recovery storms, or severe client-I",
-      "link": "https://arxiv.org/abs/2611.35236v1"
+      "published": "2026-12-02T16:15:54Z",
+      "summary": "Domain-specific models often make repeated prediction errors on certain inputs -- mistakes that are hard to fix when data and technical support are limited. Can large language models (LLMs) repair these models by editing their weights directly? To test this, we introduce Bench-DoReMi, a benchmark of 65 faulty models across seven domains and three modalities. By varying tool access and information disclosure, we check whether LLM edits can fix targeted errors without hurting performance on other ",
+      "link": "https://arxiv.org/abs/2612.04093v1"
     },
     {
-      "arxiv_id": "2611.35039v1",
-      "title": "From Assistant to Agent: Understanding Failures in LLM-Based Systems for Penetration Testing",
+      "arxiv_id": "2612.03968v1",
+      "title": "Agentic program search for primordial black hole models in single-field inflation",
       "authors": [
-        "Zhuocheng Yu",
-        "Junqiang Li",
-        "Yangyang Mei",
-        "Weihong Han",
-        "Guandong Xu",
-        "Yanchun Zhang",
-        "Jiawei Zhang"
+        "Ze-Yu Peng",
+        "Qing-Yu Lan",
+        "Zhan-He Wang",
+        "Gen Ye",
+        "Jun Zhang",
+        "Yun-Song Piao"
       ],
-      "published": "2026-11-25T08:03:27Z",
-      "summary": "Large language models (LLMs) have enabled a new generation of systems for penetration testing, yet their practical capability boundaries remain poorly understood. Existing evaluations often emphasize successful end-to-end cases or aggregate completion rates, leaving intermediate exploit progress, failure processes, and the validity of reported successes insufficiently examined. We construct a controlled benchmark of 20 known-CVE exploitation tasks, each with explicit objectives, reference exploi",
-      "link": "https://arxiv.org/abs/2611.35039v1"
+      "published": "2026-12-02T15:03:48Z",
+      "summary": "A single-field model of inflation responsible for primordial black hole (PBH) dark matter while remaining consistent with the cosmic microwave background (CMB) is difficult to construct. In this paper, we automate this construction with AgenticEvolve (arXiv:2610.31326), our evolutionary program search framework driven by large language model (LLM) agents. Each run consists of several parallel searches, called islands, and on each island an agent carries out the search in a persistent session. Th",
+      "link": "https://arxiv.org/abs/2612.03968v1"
     },
     {
-      "arxiv_id": "2611.33748v1",
-      "title": "REFORGE: LLM-Assisted RTL Bug Repair with Structured Context and Verification Feedback",
+      "arxiv_id": "2612.03700v1",
+      "title": "Secure-Miner: Improving Secure Code Generation for LLMs by Mining Secure Coding Practices",
       "authors": [
-        "Tanvir Hossain",
-        "Sudipta Paria",
-        "Aidan Gleason Myers",
-        "Swarup Bhunia",
-        "Tamzidul Hoque"
+        "Junjie Li",
+        "Jinqiu Yang"
       ],
-      "published": "2026-11-25T04:08:43Z",
-      "summary": "Large language models (LLMs) can write and repair RTL, but successful compilation or testbench execution does not establish defect removal, behavioral preservation, security, or implementation feasibility. Existing LLM-based RTL repair methods often report a single repair rate without retaining separate evidence for these properties, limiting reproducible comparison and integration into hardware design flows. We present REFORGE, which, to our knowledge, is the first LLM-assisted RTL repair frame",
-      "link": "https://arxiv.org/abs/2611.33748v1"
+      "published": "2026-12-02T12:05:36Z",
+      "summary": "Most existing research on secure code generation for Large Language Models (LLMs) heavily relies on disclosed vulnerability reports or synthetic datasets for fine-tuning. This approach frequently overlooks the diverse, secure coding practices that emerge naturally during real-world software development. This paper bridges this gap by proposing a novel framework to automatically extract and leverage secure practices observed in the wild to enhance secure code generation, with a particular focus o",
+      "link": "https://arxiv.org/abs/2612.03700v1"
     },
     {
-      "arxiv_id": "2611.33015v1",
-      "title": "PORTA: Systematic Discovery of Vulnerabilities in Identity Brokers",
+      "arxiv_id": "2612.03558v1",
+      "title": "Code-as-Agent: A Meta-Agent Automatically Evolving T2I Agents as Executable Programs",
       "authors": [
-        "Zixu Zhou",
-        "Xiangyu Guo",
-        "Ilya Grishchenko",
-        "David Lie"
+        "Zhengqiang Zhang",
+        "Qiaosi Yi",
+        "Lingchen Sun",
+        "Xiangtao Kong",
+        "Rongyuan Wu",
+        "Lei Zhang"
       ],
-      "published": "2026-11-24T17:33:24Z",
-      "summary": "Identity brokers such as Keycloak, Vault, and Dex translate authentication proofs from an upstream identity provider into sessions for downstream services. Due to their central role in authentication and trust mediation, a single vulnerability in a broker compromises every downstream service behind it. In fact, recent incidents have demonstrated that even widely adopted platforms are not immune to such issues, highlighting the critical need for systematic analysis. To build such an analysis, thi",
-      "link": "https://arxiv.org/abs/2611.33015v1"
+      "published": "2026-12-02T10:14:50Z",
+      "summary": "Text-to-image (T2I) agents orchestrating multiple tools have recently attracted increasing attention. However, their reliance on hand-crafted tool chains hinders rapid iteration and limits the agent design space, leading to suboptimal performance. In this paper, we introduce **Code-as-Agent**, a meta-agent framework that represents a T2I agent as an executable program and automatically evolves it from a minimal seed into an increasingly capable agent program. Beginning with a program containing ",
+      "link": "https://arxiv.org/abs/2612.03558v1"
     },
     {
-      "arxiv_id": "2611.32676v1",
-      "title": "AI-Generated Code Issues: A Taxonomy from Repository Histories, AI Conversations, and Developer Interviews",
+      "arxiv_id": "2612.04441v1",
+      "title": "SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills",
       "authors": [
-        "Rosalia Tufano",
-        "Nargiz Humbatova",
-        "Daniele Bifolco",
-        "Gunel Jahangirova",
-        "Fiorella Zampetti",
-        "Massimiliano Di Penta",
-        "Paolo Tonella",
-        "Gabriele Bavota"
+        "Xiaokai Zhou",
+        "Qihang He",
+        "Keyao Ding",
+        "Zhongtao He",
+        "Yiwu Ren",
+        "Xirui Li",
+        "Yang Li",
+        "Peng Chen",
+        "James Cheng",
+        "Xiao Yan",
+        "Jiawei Jiang"
       ],
-      "published": "2026-11-24T14:22:11Z",
-      "summary": "Large language models (LLMs) are increasingly used to generate source code, yet the quality issues in such code remain only partially understood. Understanding these issues can help developers adapt quality assurance practices, such as code review and testing, to better detect problems that may be more common in AI-generated than in human-written code. We study how quality issues in AI-generated code manifest in real software development activities through a mixed-method empirical study that dra",
-      "link": "https://arxiv.org/abs/2611.32676v1"
+      "published": "2026-12-02T09:35:41Z",
+      "summary": "At Tencent, a large language model (LLM) agent automates training, evaluation, and deployment workflows on an enterprise machine learning (ML) platform. Its skills encode reusable task procedures, which must continually adapt to evolving tools, resources, and user requirements in production. Existing skill optimization methods assume clean task cases, directly actionable feedback, and a fixed evaluation set, none of which production provides. In this paper, we present SkillTide, which manages th",
+      "link": "https://arxiv.org/abs/2612.04441v1"
     },
     {
-      "arxiv_id": "2611.32381v1",
-      "title": "Does Research-Paper Context Improve LLM-Generated Quadruped Navigation? An Exploratory Simulation Study",
+      "arxiv_id": "2612.03203v1",
+      "title": "On Tool Use and Selection Under Ambiguity",
       "authors": [
-        "Barnabas Juhasz",
-        "Rolf Pfister"
+        "Charles Lovering",
+        "Adam Wiemerslage",
+        "Etha Tianze Hua",
+        "Michael Krumdick",
+        "Seth Ebner",
+        "Chris Tanner"
       ],
-      "published": "2026-11-24T10:46:28Z",
-      "summary": "Large language models can write competent robot navigation code, but not only does the research on the topic advance, a model may also, due to the volume of findings, fail to recall relevant findings and apply them to the task at hand. In this work, we test whether providing particular research papers as context improves the LLM-written navigation code for the Go2 quadruped, with the LLM (Claude Opus 5) and locomotion policy frozen. Specifically, we compare the navigation controllers the LLM wri",
-      "link": "https://arxiv.org/abs/2611.32381v1"
+      "published": "2026-12-02T05:37:55Z",
+      "summary": "Large Language Models (LLMs) saturate tool-use benchmarks, and everyday use is now commonplace. However, some practical frustrations remain: For tools with sparse documentation or undocumented tacit knowledge, performance lags. We hypothesize that models fully leverage the provided tool documentation, and that gaps in performance, even in difficult environments, correspond exactly to the missing information. Using simple data-retrieval settings, we introduce tool calling tasks where critical inf",
+      "link": "https://arxiv.org/abs/2612.03203v1"
     },
     {
-      "arxiv_id": "2611.32374v1",
-      "title": "Validating Multi-Model AI-Generated Acceptance Criteria in Requirements Engineering",
+      "arxiv_id": "2612.02273v1",
+      "title": "Does Training-Free Delegation Improve Cost Efficiency in Multi-Agent Software Engineering Systems? An Empirical Study",
       "authors": [
-        "Mateen Ahmed Abbasi",
-        "Petri Ihantola",
-        "Tommi Mikkonen",
-        "Niko Mäkitalo"
+        "Mootez Saad",
+        "Mohammad Masudur Rahman",
+        "Tushar Sharma"
       ],
-      "published": "2026-11-24T10:41:13Z",
-      "summary": "Large language models (LLMs) are increasingly used in software engineering to generate artifacts such as requirements, user stories, acceptance criteria, documentation, and code. Their use in requirements engineering raises important questions about correctness, traceability, and hallucination, especially because flawed specifications can affect later design, implementation, and verification activities. While much recent work on AI-assisted software engineering has focused on code generation and",
-      "link": "https://arxiv.org/abs/2611.32374v1"
+      "published": "2026-12-01T17:32:23Z",
+      "summary": "Large language model agents are increasingly used for software engineering (SE) tasks, but relying solely on frontier models incurs high costs. Prior work reduces these costs by delegating subtasks to cheaper models via learned routing policies, which require costly task-specific trajectory data, or fixed roles, which hinder generalizability. Consequently, little is known about training-free, role-free delegation across distinct SE tasks. We conduct a controlled empirical study comparing two set",
+      "link": "https://arxiv.org/abs/2612.02273v1"
     },
     {
-      "arxiv_id": "2611.32089v1",
-      "title": "Automated Smoke Testing for Multi-ending Game Quests via Large Language Models",
+      "arxiv_id": "2612.02053v1",
+      "title": "Analyzing and Clarifying Software Change Intentions via Project Asset Dependency Mining",
       "authors": [
-        "Jinyu Cai",
-        "Mingyue Zhang",
-        "Nianyu Li",
-        "Jinglue Xu",
-        "Tianshui Li",
-        "Jialong Li",
-        "Hitoshi Iba",
-        "Kenji Tei"
+        "Yingtao Fang",
+        "Zhi Jin",
+        "Tiankuo Zhao",
+        "Anshun Hu",
+        "Jia Li",
+        "Kui Liu",
+        "Dongming Jin",
+        "Linyu Li"
       ],
-      "published": "2026-11-24T07:12:39Z",
-      "summary": "Modern game quests are increasingly trending toward high freedom and multiple endings, making their design and testing more complex. Smoke testing in games aims to rapidly validate quest functionality, but existing automated testing approaches face critical limitations when handling quests with branching narratives, and multiple possible endings. These challenges result in insufficient exploration of endings, redundant action sequences, and prohibitively high interaction costs. To address these ",
-      "link": "https://arxiv.org/abs/2611.32089v1"
+      "published": "2026-12-01T15:35:34Z",
+      "summary": "Software changes are often initiated by Software Change Intentions (SCIs), expressed as brief natural-language statements. Developers must clarify these intentions by consulting project documents to recover the implementation context required for code changes. This process is time-consuming and prone to misunderstanding. Large language models (LLMs), even with retrieval-augmented generation, struggle to ground SCIs in project-specific knowledge because relevant information is heterogeneous and s",
+      "link": "https://arxiv.org/abs/2612.02053v1"
     },
     {
-      "arxiv_id": "2611.31993v1",
-      "title": "Not Just Any Example: Security Requirements and Fix Patterns for Guiding LLM Vulnerability Repair",
+      "arxiv_id": "2612.01715v1",
+      "title": "From Availability to Utility: Auditing Skill Uptake and Conversion in LLM Agents",
       "authors": [
-        "Zichen Liu",
-        "Liangyi Huang",
-        "Stanley Nguyen",
-        "Kha Tu Nguyen",
-        "Xinda Wang",
-        "Xusheng Xiao"
+        "Penghao Jiang",
+        "Jiayi Li",
+        "Jiaojiao Jiang",
+        "Yulei Sui",
+        "Xiao Cheng"
       ],
-      "published": "2026-11-24T05:45:50Z",
-      "summary": "Software vulnerabilities leave systems open to attack, and their remediation is often delayed. Large language models (LLMs) have advanced automated patch generation, yet passing functionality tests does not ensure that a patch enforces the security requirement the vulnerability violated. Existing vulnerability repair techniques rely on curated patterns or templates with limited coverage, leaving unclear which repair strategies carry over across vulnerabilities and how they can steer LLMs. We pre",
-      "link": "https://arxiv.org/abs/2611.31993v1"
+      "published": "2026-12-01T12:54:56Z",
+      "summary": "Reusable skills extend large language model agents with procedural instructions, code, and task-specific knowledge. Yet availability does not ensure utility. In realistic agent harnesses, an agent must discover a skill, interpret it, and translate its guidance into verifier-compliant actions. Many benchmarks directly provide task-matched skills and leave this uptake process unobserved. We present a controlled audit of clean skill availability across 87 tasks and four model families. Using 348 pa",
+      "link": "https://arxiv.org/abs/2612.01715v1"
     },
     {
-      "arxiv_id": "2611.30932v1",
-      "title": "Carried-Over and Agent-Native Threats in the Supply Chain of LLM Agent Skills",
+      "arxiv_id": "2612.01451v1",
+      "title": "Comparing Humans and LLMs in Software Engineering Research",
       "authors": [
-        "Kaixuan Li",
-        "Wenbo Guo",
-        "Sen Chen",
-        "Yang Liu"
+        "Marc Herrmann",
+        "Tolga Çakır",
+        "Michael Mircea",
+        "Elisa Schmid",
+        "Martin Obaidi",
+        "Kurt Schneider"
       ],
-      "published": "2026-11-23T16:20:29Z",
-      "summary": "Agent skills are reusable packages that extend a large language model (LLM) agent with scripts, third-party dependencies, and natural-language instructions. An agent builds a skill's arguments from user requests and untrusted external content, so a flaw left by a benign author can escalate a prompt injection to code execution. Existing studies target malicious skills or a single attack vector, and none tests whether an agent can reach such flaws. We present the first registry-scale empirical stu",
-      "link": "https://arxiv.org/abs/2611.30932v1"
+      "published": "2026-12-01T10:07:51Z",
+      "summary": "Empirical studies increasingly compare large language models (LLMs) with human performance in software engineering tasks. These studies use a wide range of evaluation practices and study designs, yet little is known about how such comparisons were designed, justified, and reported in practice. This is a problem because conclusions about LLM capability depend directly on assumptions about fairness, comparability, and evaluation. When these assumptions remain implicit or inconsistently documented,",
+      "link": "https://arxiv.org/abs/2612.01451v1"
     },
     {
-      "arxiv_id": "2611.30894v1",
-      "title": "Useful but Unwieldy: How Software Engineers Perceive the Design of Chain-of-Thought Explanations in Coding Agents",
+      "arxiv_id": "2612.01356v1",
+      "title": "VeriScope: Measuring Verification-Ready Verilog Artifacts",
       "authors": [
-        "Carlos Rafael Catalan",
-        "Lheane Marie Dizon",
-        "Patricia Nicole Monderin",
-        "Hyo Jin Do",
-        "Qiaosi Wang"
+        "Wei Zhang",
+        "Jian Yang",
+        "Jiajun Wu",
+        "Junhang Cheng",
+        "Chufan He",
+        "Yihang Lou",
+        "Xianglong Liu"
       ],
-      "published": "2026-11-23T15:57:22Z",
-      "summary": "Coding agents (CAs) powered by Large Language Models (LLMs) are increasingly integrated into software engineering (SE) workflows. As these CAs take up more tasks and responsibilities, it is imperative for software engineers to understand the CA's rationale behind its' decisions, also known as the chain-of-thought (CoT). During the interaction, some CAs are capable of showing this CoT as a separate message to users with the goal of providing transparency and explainability. However, its effective",
-      "link": "https://arxiv.org/abs/2611.30894v1"
+      "published": "2026-12-01T09:21:38Z",
+      "summary": "Large language models (LLMs) are increasingly used in hardware-oriented coding workflows, yet open resources for evaluating first-pass RTL beyond execution remain limited. We present VeriScope, an open benchmark and evaluation suite of 568 problems spanning basic combinational gates through module-level designs and a 95-task L4+ top-end slice (92 L4 system tasks plus 3 L5 stress tests). A developer agent receives a natural-language task brief, returns a single RTL draft, and that artifact is eva",
+      "link": "https://arxiv.org/abs/2612.01356v1"
     },
     {
-      "arxiv_id": "2611.30590v1",
-      "title": "POMA: Beyond Final Flags -- Process-Level Evaluation of Base LLMs in Vulnerability Exploitation",
+      "arxiv_id": "2612.01122v1",
+      "title": "HandsOffBench: Can Agents Autonomously Complete Everyday Projects from Start to Finish?",
       "authors": [
-        "Gufeng Zhang",
-        "Yiru Zhao",
-        "Shengyu Liu",
-        "Weichen Yan",
-        "Xingwang Xiang",
-        "Yiran Ma",
-        "Benxiao Tang",
-        "Lei Zhao",
-        "Jinxin Ma"
-      ],
-      "published": "2026-11-23T12:31:14Z",
-      "summary": "As large language models (LLMs) evolve from text generation to autonomous software-engineering execution, automated vulnerability exploitability verification has emerged as a vital frontier in software quality assurance and security validation. Existing security benchmarks, however, largely judge models by binary pass/fail outcomes or coarse stage milestones. Such outcome-centric scoring obscures fine-grained failure dynamics across long-horizon execution and conflates the intrinsic capability o",
-      "link": "https://arxiv.org/abs/2611.30590v1"
-    },
-    {
-      "arxiv_id": "2611.30350v1",
-      "title": "RepoClean: Evaluating Coding Agents on Repository-Level Obsolete Code Cleanup",
-      "authors": [
-        "Hongyixuan Yuan",
-        "Qixing Zhou",
-        "Pengcheng Huang",
-        "Qingshuo Ni",
-        "Runsong Zhao",
-        "Shaokai He",
-        "Xiangpeng Li",
-        "Deqiang Ouyang"
-      ],
-      "published": "2026-11-23T09:22:53Z",
-      "summary": "Large language model (LLM) agents have demonstrated strong repository-level programming capabilities. However, as software evolves, repository code may become redundant or obsolete, increasing maintenance costs and potentially introducing functional issues. Agents must therefore identify and remove unnecessary code safely, yet autonomous repository-level code cleanup remains insufficiently evaluated in isolation. To evaluate this capability, we introduce RepoClean, a benchmark of 200 cleanup tas",
-      "link": "https://arxiv.org/abs/2611.30350v1"
-    },
-    {
-      "arxiv_id": "2611.29942v1",
-      "title": "LLM-Assisted Software Migration: from Module-Level Transformation to Repository-Level Integration",
-      "authors": [
-        "Yanan Zhang",
-        "Shengqi Liu",
-        "Tao Zhang",
-        "Yidi Liu",
-        "Alan Tang",
-        "Hailong Chen",
-        "Yantao Jia"
-      ],
-      "published": "2026-11-23T03:02:55Z",
-      "summary": "Software migration adapts an existing implementation to a new language, version, API, framework, or platform while preserving its behavior. Large language models (LLMs) succeed on individual functions and modules, but this success does not readily carry over to entire repositories, particularly deployable applications. This survey reviews LLM-assisted migration from module-level transformation to repository-level integration, culminating in the delivery of complete applications. We analyze 96 so",
-      "link": "https://arxiv.org/abs/2611.29942v1"
-    },
-    {
-      "arxiv_id": "2611.29853v1",
-      "title": "Landscape and Taxonomy of Prompt Engineering Patterns in Software Engineering",
-      "authors": [
-        "Yuya Sasaki",
-        "Hironori Washizaki",
-        "Jialong Li",
-        "Nobukazu Yoshioka",
-        "Naoyasu Ubayashi",
-        "Yoshiaki Fukazawa"
-      ],
-      "published": "2026-11-23T00:23:04Z",
-      "summary": "Advancements in large language models (LLMs) have enhanced their ability to handle ambiguous user instructions. However, effective prompt patterns remain crucial for usability and comprehension. This article presents a taxonomy of prompt engineering patterns for software engineering. It is based on a systematic literature review that was conducted in early 2023, when LLMs still faced significant limitations in context length and inference capabilities. Our study explores techniques that enhance ",
-      "link": "https://arxiv.org/abs/2611.29853v1"
-    },
-    {
-      "arxiv_id": "2611.29822v1",
-      "title": "Can Vibe Coding Produce Accessible Websites: An Empirical Study on LLM Coding Agents and Skills",
-      "authors": [
-        "Syed Fatiul Huq",
-        "Md. Asif Haider",
-        "Abu Jafar Saifullah",
-        "Thomas Zimmermann",
-        "Sam Malek"
-      ],
-      "published": "2026-11-22T23:00:38Z",
-      "summary": "Large language model (LLM) coding agents increasingly allow developers and non-professionals to create websites through natural-language instructions, with limited inspection of the generated source code. Although this ``vibe coding'' workflow lowers barriers to software creation, it may also propagate accessibility defects at scale. We investigate the accessibility of websites generated end-to-end by contemporary coding agents and whether agent-level accessibility interventions improve their ou",
-      "link": "https://arxiv.org/abs/2611.29822v1"
-    },
-    {
-      "arxiv_id": "2611.29800v1",
-      "title": "Generating Safety-Critical Driving Scenarios from Role-Typed Signal Temporal Logic Specifications Drafted by Large Language Models",
-      "authors": [
-        "Zifan Zeng",
-        "Qunli Zhang",
-        "Peng Wang",
-        "Shiming Liu",
-        "Feng Liu",
-        "Zheng Hu"
-      ],
-      "published": "2026-11-22T22:04:15Z",
-      "summary": "Safety-critical scenarios are rare in recorded driving and must be generated to test and train motion planners of automated vehicles. In guided diffusion models, each scenario type needs its own weighted objective, separate from the validity check. Optimized together with the attacker, the vehicle under test can cancel the attack or draw it toward itself. We state each scenario as a signal temporal logic specification with clauses typed by role. Every clause names the agent it may change and the",
-      "link": "https://arxiv.org/abs/2611.29800v1"
-    },
-    {
-      "arxiv_id": "2611.29727v1",
-      "title": "Admitted Is Not Effective: Lessons from a Notary-Gated Retrospective Loop in an Agentic Pipeline",
-      "authors": [
-        "Lo Gullstrand Heander",
-        "Emma Söderberg",
-        "Christofer Rydenfält"
-      ],
-      "published": "2026-11-22T19:45:52Z",
-      "summary": "Agentic software development pipelines with frozen prompts can repeat the same mistakes across pull requests (PRs), yet ungoverned additions to instruction files grow without bound and do not generally improve task success. We present a retrospective loop for a four-stage large language model (LLM) pipeline in which a Retrospective agent proposes edits to learned rules every ten PRs and a Notary admits, merges, or rejects them while recording each decision in a provenance ledger. In a pre-regist",
-      "link": "https://arxiv.org/abs/2611.29727v1"
-    },
-    {
-      "arxiv_id": "2611.29321v2",
-      "title": "Multi-Agent Coordinated Method-Level Refactoring of Rust Code",
-      "authors": [
-        "Yijian Zheng",
+        "Yuxin Chen",
+        "Zhengzhou Cai",
         "Yi Zhang",
-        "Juyuan Zhang",
-        "Di Cui"
+        "Ziang Ye",
+        "Yaorui Shi",
+        "Mayongyi Jin",
+        "Yaqi Huo",
+        "Fan Wu",
+        "An Wang",
+        "Hansi Yang",
+        "Xi Su",
+        "Yueqing Sun",
+        "Xierui Song",
+        "Xiang Wang",
+        "An Zhang",
+        "Tat-Seng Chua"
       ],
-      "published": "2026-11-22T08:34:05Z",
-      "summary": "As Rust codebases evolve, developers refactor code to reduce duplication, simplify complex methods, and keep related functionality together. Developers can make these changes manually or use IDE assists for supported operations, then check the resulting code with compiler diagnostics and tests. Method-level refactoring in Rust must preserve observable behavior while accounting for ownership, borrowing, and lifetimes. We present a large language model (LLM)-based workflow for extracting, inlining",
-      "link": "https://arxiv.org/abs/2611.29321v2"
+      "published": "2026-12-01T06:53:42Z",
+      "summary": "Large language models are increasingly deployed as general-purpose assistants to fulfill everyday user requests across applications and services. As their performance on individual tasks improves, a central question is whether agents can reliably complete entire everyday projects without further human intervention. We introduce HandsOffBench, a benchmark comprising 32 everyday projects in a dynamic simulated world featuring 70 web applications, 194 stateful services, and code execution environme",
+      "link": "https://arxiv.org/abs/2612.01122v1"
+    },
+    {
+      "arxiv_id": "2612.01110v1",
+      "title": "Codit-Bench - Can Large Language Models Find Bugs in Code Auditing?",
+      "authors": [
+        "Yuesong Feng",
+        "Zheng Zhang",
+        "Haoran Ding",
+        "Zhaoguo Wang"
+      ],
+      "published": "2026-12-01T06:50:01Z",
+      "summary": "Large language models (LLMs) are increasingly used in code auditing, yet their ability to find unknown bugs remains insufficiently evaluated. Existing benchmarks emphasize fixing known bugs, reviewing code changes, or exposing bugs through execution and repair. We introduce Codit-Bench to evaluate models' ability to find bugs in code auditing. An automated pipeline converts real GitHub issues and linked pull requests into tasks with bounded call graphs, behavioral specifications, and hidden grou",
+      "link": "https://arxiv.org/abs/2612.01110v1"
     }
   ]
 }

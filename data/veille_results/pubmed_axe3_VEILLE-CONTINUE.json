@@ -3,9 +3,16 @@
   "nom": "Veille générale simulation hybride santé",
   "query": "(\"hybrid simulation\" OR \"multi-method simulation\" OR \"DES-ABM\" OR \"SD-ABM\") AND (health* OR hospital OR epidemiol*)",
   "axis": "axe3",
-  "executed_at": "2026-11-30",
-  "total_count_pubmed": "39",
+  "executed_at": "2026-12-07",
+  "total_count_pubmed": "40",
   "articles": [
+    {
+      "pmid": "43127816",
+      "title": "The Effect of Hybrid Simulation-Based Breastfeeding Counseling Education on Midwifery Students' Psychosocial Care Competency and Communication Skills.",
+      "journal": "Breastfeeding medicine : the official journal of the Academy of Breastfeeding Medicine",
+      "pubdate": "2026 Dec 2",
+      "doi": "10.1177/15568253261513649"
+    },
     {
       "pmid": "42953415",
       "title": "Virtual Reality in Surgical Education: Evidence, Applications, Implementation Challenges, and Future Directions.",
@@ -208,14 +215,15 @@
       "journal": "Journal of environmental management",
       "pubdate": "2025 Jun",
       "doi": "10.1016/j.jenvman.2025.125600"
-    },
-    {
-      "pmid": "40343944",
-      "title": "Consensus on core competencies for simulation training in ultrasound-guided renal biopsy.",
-      "journal": "PloS one",
-      "pubdate": "2025",
-      "doi": "10.1371/journal.pone.0319788"
     }
   ],
-  "new_articles": []
+  "new_articles": [
+    {
+      "pmid": "43127816",
+      "title": "The Effect of Hybrid Simulation-Based Breastfeeding Counseling Education on Midwifery Students' Psychosocial Care Competency and Communication Skills.",
+      "journal": "Breastfeeding medicine : the official journal of the Academy of Breastfeeding Medicine",
+      "pubdate": "2026 Dec 2",
+      "doi": "10.1177/15568253261513649"
+    }
+  ]
 }

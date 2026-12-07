@@ -3,8 +3,19 @@
   "nom": "Traçabilité, provenance et gouvernance du code généré par IA",
   "search_query": "all:\"code provenance\" OR all:\"AI code governance\" OR (cat:cs.SE AND all:\"semantic validation\")",
   "axis": "axe1_2",
-  "executed_at": "2026-11-30",
+  "executed_at": "2026-12-07",
   "articles": [
+    {
+      "arxiv_id": "2612.04764v1",
+      "title": "Feasible by Construction, Wrong by Interpretation: A Reference Architecture for Operational Decision Systems with Learned Interpreters",
+      "authors": [
+        "Spurthi Tallam",
+        "Hemanth Kumar Kolluru"
+      ],
+      "published": "2026-12-03T00:31:01Z",
+      "summary": "Source resolution can discard a correct interpretation of a supplier notice before it reaches the release gate, allowing a decision to violate a hard constraint. We specify five checkable requirements for a six-layer reference architecture and characterize when its release gate can guarantee compliance. Under the stated assumptions, a gate without further observation guarantees compliance almost surely if and only if every action in its release support is feasible in all states consistent with i",
+      "link": "https://arxiv.org/abs/2612.04764v1"
+    },
     {
       "arxiv_id": "2611.23611v1",
       "title": "RefinementGuard: Counterexample-Directed Semantic Qualification for Hidden Agent-Tool Execution",
@@ -389,18 +400,19 @@
       "published": "2026-03-15T05:34:16Z",
       "summary": "Enterprises increasingly need natural language (NL) question answering over hybrid data lakes that combine structured tables and unstructured documents. Current deployed solutions, including RAG-based systems, typically rely on brute-force retrieval from each store and post-hoc merging. Such approaches are inefficient and leaky, and more critically, they lack explicit support for multi-hop reasoning, where a query is decomposed into successive steps (hops) that may traverse back and forth betwee",
       "link": "https://arxiv.org/abs/2603.14229v1"
-    },
-    {
-      "arxiv_id": "2602.11887v1",
-      "title": "Verifiable Provenance of Software Artifacts with Zero-Knowledge Compilation",
-      "authors": [
-        "Javier Ron",
-        "Martin Monperrus"
-      ],
-      "published": "2026-02-12T12:36:36Z",
-      "summary": "Verifying that a compiled binary originates from its claimed source code is a fundamental security requirement, called source code provenance. Achieving verifiable source code provenance in practice remains challenging. The most popular technique, called reproducible builds, requires difficult matching and reexecution of build toolchains and environments. We propose a novel approach to verifiable provenance based on compiling software with zero-knowledge virtual machines (zkVMs). By executing a ",
-      "link": "https://arxiv.org/abs/2602.11887v1"
     }
   ],
-  "new_articles": []
+  "new_articles": [
+    {
+      "arxiv_id": "2612.04764v1",
+      "title": "Feasible by Construction, Wrong by Interpretation: A Reference Architecture for Operational Decision Systems with Learned Interpreters",
+      "authors": [
+        "Spurthi Tallam",
+        "Hemanth Kumar Kolluru"
+      ],
+      "published": "2026-12-03T00:31:01Z",
+      "summary": "Source resolution can discard a correct interpretation of a supplier notice before it reaches the release gate, allowing a decision to violate a hard constraint. We specify five checkable requirements for a six-layer reference architecture and characterize when its release gate can guarantee compliance. Under the stated assumptions, a gate without further observation guarantees compliance almost surely if and only if every action in its release support is feasible in all states consistent with i",
+      "link": "https://arxiv.org/abs/2612.04764v1"
+    }
+  ]
 }
