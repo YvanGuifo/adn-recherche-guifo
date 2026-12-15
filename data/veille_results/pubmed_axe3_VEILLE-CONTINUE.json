@@ -3,9 +3,16 @@
   "nom": "Veille générale simulation hybride santé",
   "query": "(\"hybrid simulation\" OR \"multi-method simulation\" OR \"DES-ABM\" OR \"SD-ABM\") AND (health* OR hospital OR epidemiol*)",
   "axis": "axe3",
-  "executed_at": "2026-12-07",
-  "total_count_pubmed": "40",
+  "executed_at": "2026-12-15",
+  "total_count_pubmed": "41",
   "articles": [
+    {
+      "pmid": "43166794",
+      "title": "Addressing an Unmet Gap in Endoscopy Training: A Proof-of-Concept Pilot Study on Enhancing Non-Technical Skills Along the Endoscopy Care Pathway Using Hybrid Simulation.",
+      "journal": "Clinics and research in hepatology and gastroenterology",
+      "pubdate": "2026 Dec 10",
+      "doi": "10.1016/j.clinre.2026.102987"
+    },
     {
       "pmid": "43127816",
       "title": "The Effect of Hybrid Simulation-Based Breastfeeding Counseling Education on Midwifery Students' Psychosocial Care Competency and Communication Skills.",
@@ -208,22 +215,15 @@
       "journal": "BMC nursing",
       "pubdate": "2025 Jul 1",
       "doi": "10.1186/s12912-025-03386-1"
-    },
-    {
-      "pmid": "40345087",
-      "title": "Sustainable water allocation under climate change: Deep learning approaches to predict drinking water shortages.",
-      "journal": "Journal of environmental management",
-      "pubdate": "2025 Jun",
-      "doi": "10.1016/j.jenvman.2025.125600"
     }
   ],
   "new_articles": [
     {
-      "pmid": "43127816",
-      "title": "The Effect of Hybrid Simulation-Based Breastfeeding Counseling Education on Midwifery Students' Psychosocial Care Competency and Communication Skills.",
-      "journal": "Breastfeeding medicine : the official journal of the Academy of Breastfeeding Medicine",
-      "pubdate": "2026 Dec 2",
-      "doi": "10.1177/15568253261513649"
+      "pmid": "43166794",
+      "title": "Addressing an Unmet Gap in Endoscopy Training: A Proof-of-Concept Pilot Study on Enhancing Non-Technical Skills Along the Endoscopy Care Pathway Using Hybrid Simulation.",
+      "journal": "Clinics and research in hepatology and gastroenterology",
+      "pubdate": "2026 Dec 10",
+      "doi": "10.1016/j.clinre.2026.102987"
     }
   ]
 }

@@ -3,7 +3,7 @@
   "nom": "Traçabilité, provenance et gouvernance du code généré par IA",
   "search_query": "all:\"code provenance\" OR all:\"AI code governance\" OR (cat:cs.SE AND all:\"semantic validation\")",
   "axis": "axe1_2",
-  "executed_at": "2026-12-07",
+  "executed_at": "2026-12-15",
   "articles": [
     {
       "arxiv_id": "2612.04764v1",
@@ -402,17 +402,5 @@
       "link": "https://arxiv.org/abs/2603.14229v1"
     }
   ],
-  "new_articles": [
-    {
-      "arxiv_id": "2612.04764v1",
-      "title": "Feasible by Construction, Wrong by Interpretation: A Reference Architecture for Operational Decision Systems with Learned Interpreters",
-      "authors": [
-        "Spurthi Tallam",
-        "Hemanth Kumar Kolluru"
-      ],
-      "published": "2026-12-03T00:31:01Z",
-      "summary": "Source resolution can discard a correct interpretation of a supplier notice before it reaches the release gate, allowing a decision to violate a hard constraint. We specify five checkable requirements for a six-layer reference architecture and characterize when its release gate can guarantee compliance. Under the stated assumptions, a gate without further observation guarantees compliance almost surely if and only if every action in its release support is feasible in all states consistent with i",
-      "link": "https://arxiv.org/abs/2612.04764v1"
-    }
-  ]
+  "new_articles": []
 }
